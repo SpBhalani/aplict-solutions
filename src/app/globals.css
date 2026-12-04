@@ -1,9 +1,35 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Marion';
+  src: url('/fonts/Marion-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Marion';
+  src: url('/fonts/Marion-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Marion';
+  src: url('/fonts/Marion-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* Premium Dark Tech Theme - No light mode */
 :root {
-  --background: #09172B; /* pearl-black */
-  --foreground: #DEFFFB; /* forest-mint */
+  --background: #09172B;
+  /* pearl-black */
+  --foreground: #FFFFFF;
+  /* changed to white, legacy was forest-mint DEFFFB */
 }
 
 @theme inline {
@@ -11,10 +37,4 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }

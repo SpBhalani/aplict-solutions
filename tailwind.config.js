@@ -1,72 +1,99 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-    content: [
-      './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
-      './src/components/**/*.{js,ts,jsx,tsx,mdx}',
-      './src/app/**/*.{js,ts,jsx,tsx,mdx}',
-    ],
-    theme: {
-      extend: {
-        colors: {
-          border: 'var(--color-border)', // baby-blue at 20% opacity
-          input: 'var(--color-input)', // lapis-blue with opacity
-          ring: 'var(--color-ring)', // sea-teal
-          background: 'var(--color-background)', // pearl-black
-          'background-alt': 'var(--color-background-alt)', // lapis-blue with opacity
-          foreground: 'var(--color-foreground)', // forest-mint
-          primary: {
-            DEFAULT: 'var(--color-primary)', // sea-teal
-            foreground: 'var(--color-primary-foreground)', // pearl-black
-          },
-          secondary: {
-            DEFAULT: 'var(--color-secondary)', // lapis-blue
-            foreground: 'var(--color-secondary-foreground)', // forest-mint
-          },
-          accent: {
-            DEFAULT: 'var(--color-accent)', // aqua-green
-            foreground: 'var(--color-accent-foreground)', // pearl-black
-            2: 'var(--color-accent-2)', // dodger-blue
-          },
-          muted: {
-            DEFAULT: 'var(--color-muted)', // baby-blue with opacity
-            foreground: 'var(--color-muted-foreground)', // forest-mint with opacity
-          },
-          card: {
-            DEFAULT: 'var(--color-card)', // lapis-blue with opacity
-            foreground: 'var(--color-card-foreground)', // forest-mint
-          },
-          popover: {
-            DEFAULT: 'var(--color-popover)', // lapis-blue with opacity
-            foreground: 'var(--color-popover-foreground)', // forest-mint
-          },
-          destructive: {
-            DEFAULT: 'var(--color-destructive)', // red-500
-            foreground: 'var(--color-destructive-foreground)', // forest-mint
-          },
-          success: {
-            DEFAULT: 'var(--color-success)', // aqua-green
-            foreground: 'var(--color-success-foreground)', // pearl-black
-          },
-          warning: {
-            DEFAULT: 'var(--color-warning)', // amber-500
-            foreground: 'var(--color-warning-foreground)', // pearl-black
-          },
-          error: {
-            DEFAULT: 'var(--color-error)', // red-500
-            foreground: 'var(--color-error-foreground)', // forest-mint
-          },
+  content: [
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // ── existing tokens (keep all as-is) ──
+        border: 'var(--color-border)',
+        input: 'var(--color-input)',
+        ring: 'var(--color-ring)',
+        background: 'var(--color-background)',
+        'background-alt': 'var(--color-background-alt)',
+        foreground: 'var(--color-foreground)',
+        primary: {
+          DEFAULT: 'var(--color-primary)',
+          foreground: 'var(--color-primary-foreground)',
         },
-        fontFamily: {
-          sans: ['Plus Jakarta Sans', 'sans-serif'],
-          heading: ['Bricolage Grotesque', 'sans-serif'],
-          serif: ['Instrument Serif', 'serif'],
+        secondary: {
+          DEFAULT: 'var(--color-secondary)',
+          foreground: 'var(--color-secondary-foreground)',
         },
-        borderRadius: {
-          lg: 'var(--radius)',
-          md: 'calc(var(--radius) - 4px)',
-          sm: 'calc(var(--radius) - 8px)',
+        accent: {
+          DEFAULT: 'var(--color-accent)',
+          foreground: 'var(--color-accent-foreground)',
+          2: 'var(--color-accent-2)',
         },
+        muted: {
+          DEFAULT: 'var(--color-muted)',
+          foreground: 'var(--color-muted-foreground)',
+        },
+        card: {
+          DEFAULT: 'var(--color-card)',
+          foreground: 'var(--color-card-foreground)',
+        },
+        popover: {
+          DEFAULT: 'var(--color-popover)',
+          foreground: 'var(--color-popover-foreground)',
+        },
+        destructive: {
+          DEFAULT: 'var(--color-destructive)',
+          foreground: 'var(--color-destructive-foreground)',
+        },
+        success: {
+          DEFAULT: 'var(--color-success)',
+          foreground: 'var(--color-success-foreground)',
+        },
+        warning: {
+          DEFAULT: 'var(--color-warning)',
+          foreground: 'var(--color-warning-foreground)',
+        },
+        error: {
+          DEFAULT: 'var(--color-error)',
+          foreground: 'var(--color-error-foreground)',
+        },
+
+        // ── ADD: new brand tokens ──
+        'forest-mint': 'var(--color-forest-mint)',
+        // Literal hex so opacity modifiers such as bg-sea-teal/20 work
+        'pearl-black': '#09172B',
+        'sea-teal': '#1D9689',
+        'aqua-green': '#1DE289',
+        'lapis-blue': '#193F75',
+        'dodger-blue': '#3588FF',
+        'iceberg': 'var(--color-iceberg)',
+        'jagged-ice': 'var(--color-jagged-ice)',
+        'hawkes-blue': 'var(--color-hawkes-blue)',
+        'baby-blue': 'var(--color-baby-blue)',
+      },
+
+      // ── REPLACE fontFamily ──
+      fontFamily: {
+        sans: ['var(--font-sans)', 'Work Sans', 'sans-serif'],
+        heading: ['var(--font-heading)', 'Space Grotesk', 'sans-serif'],
+        serif: ['var(--font-serif)', 'Marion', 'Playfair Display', 'serif'],
+      },
+
+      // ── ADD: gradient backgroundImage tokens ──
+      backgroundImage: {
+        'gradient-primary': 'var(--gradient-primary)',
+        'gradient-teal': 'var(--gradient-teal)',
+        'gradient-blue': 'var(--gradient-blue)',
+        'gradient-hero': 'var(--gradient-hero)',
+        'gradient-card': 'var(--gradient-card)',
+      },
+
+      // ── keep borderRadius as-is ──
+      borderRadius: {
+        lg: 'var(--radius)',
+        md: 'calc(var(--radius) - 4px)',
+        sm: 'calc(var(--radius) - 8px)',
       },
     },
-    plugins: [],
-  }
+  },
+  plugins: [],
+}

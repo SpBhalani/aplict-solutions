@@ -14,21 +14,28 @@ import Icon from '@/components/ui/AppIcon';
 import JsonLd from '@/components/seo/JsonLd';
 import BreadcrumbSchema from '@/components/seo/BreadcrumbSchema';
 
-export default function HomepageClient() {
+import HomepageBlueprintSection from '@/components/home/HomepageBlueprintSection';
+import { ContentItem } from '@/types/blueprint';
+
+interface HomepageClientProps {
+  blueprintPreviews?: ContentItem[];
+}
+
+export default function HomepageClient({ blueprintPreviews = [] }: HomepageClientProps) {
   // Sync mask with circle positions in real-time using requestAnimationFrame
   useEffect(() => {
     const gridElement = document.getElementById('hero-static-grid');
     const circle1 = document.getElementById('hero-circle-1');
     const circle2 = document.getElementById('hero-circle-2');
-    
+
     if (!gridElement || !circle1 || !circle2) return;
-    
+
     const updateMask = () => {
       const style1 = window.getComputedStyle(circle1);
       const style2 = window.getComputedStyle(circle2);
       const transform1 = style1.transform;
       const transform2 = style2.transform;
-      
+
       // Parse transform matrix to get translate values
       const getTranslate = (transform: string) => {
         if (transform === 'none') return { x: 0, y: 0 };
@@ -39,25 +46,25 @@ export default function HomepageClient() {
         }
         return { x: 0, y: 0 };
       };
-      
+
       const translate1 = getTranslate(transform1);
       const translate2 = getTranslate(transform2);
-      
+
       gridElement.style.setProperty('--mask-1-x', `${translate1.x}px`);
       gridElement.style.setProperty('--mask-1-y', `${translate1.y}px`);
       gridElement.style.setProperty('--mask-2-x', `${translate2.x}px`);
       gridElement.style.setProperty('--mask-2-y', `${translate2.y}px`);
     };
-    
+
     // Update on every frame for smooth animation
     let animationFrameId: number;
     const animate = () => {
       updateMask();
       animationFrameId = requestAnimationFrame(animate);
     };
-    
+
     animate();
-    
+
     return () => {
       if (animationFrameId) {
         cancelAnimationFrame(animationFrameId);
@@ -138,16 +145,16 @@ export default function HomepageClient() {
         <section className="pt-28 pb-20 lg:pt-36 lg:pb-32 hero-bg-elegant relative">
           {/* Static Grid Layer - Only visible through circles */}
           <div className="hero-static-grid" id="hero-static-grid" />
-          
+
           {/* Animated Circular Gradient Orbs - Colored circles only, NO grid */}
           <div className="hero-grid-circle hero-circle-1" id="hero-circle-1">
             <div className="hero-circle-gradient" />
           </div>
-          
+
           <div className="hero-grid-circle hero-circle-2" id="hero-circle-2">
             <div className="hero-circle-gradient" />
           </div>
-          
+
           <div className="max-w-7xl mx-auto px-6 text-center space-y-12 hero-content relative z-10">
             <div className="space-y-6 max-w-4xl mx-auto fade-in-up">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-black/5 bg-black/5 backdrop-blur-md">
@@ -171,9 +178,9 @@ export default function HomepageClient() {
               </div>
 
               <div className="transition-all duration-500 ease-in-out">
-              <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-medium leading-relaxed">
+                <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-medium leading-relaxed">
                   We empower businesses to thrive in the digital age with our cutting edge IT application development and maintenance services architected using open source technologies that are benchmarked to industry standards and optimized to your business needs.
-              </p>
+                </p>
               </div>
             </div>
 
@@ -337,7 +344,7 @@ export default function HomepageClient() {
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/15 via-primary/8 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute top-0 right-0 w-32 h-32 bg-primary/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700" />
                 <div className="absolute bottom-0 left-0 w-24 h-24 bg-accent/20 rounded-full blur-2xl translate-y-1/2 -translate-x-1/2 group-hover:scale-125 transition-transform duration-700" />
-                
+
                 <div className="relative p-8 space-y-6 h-full flex flex-col">
                   {/* Large Number Badge */}
                   <div className="flex items-start justify-between">
@@ -346,14 +353,14 @@ export default function HomepageClient() {
                     </div>
                     <div className="size-3 rounded-full bg-primary group-hover:bg-accent transition-colors" />
                   </div>
-                  
+
                   <div className="space-y-3 flex-1">
                     <h3 className="text-2xl font-heading font-bold text-foreground">Artificial Intelligence</h3>
                     <p className="text-muted-foreground leading-relaxed text-sm">
                       Unlock new possibilities with intelligent solutions. Custom AI models for predictive analytics, NLP, and computer vision.
                     </p>
                   </div>
-                  
+
                   <div className="pt-4 border-t border-primary/10">
                     <span className="text-sm font-semibold text-primary group-hover:text-accent transition-colors flex items-center gap-2">
                       Learn More
@@ -368,7 +375,7 @@ export default function HomepageClient() {
                 <div className="absolute inset-0 bg-gradient-to-br from-secondary/15 via-secondary/8 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute top-0 right-0 w-28 h-28 bg-secondary/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700" />
                 <div className="absolute bottom-0 left-0 w-20 h-20 bg-accent-2/20 rounded-full blur-2xl translate-y-1/2 -translate-x-1/2 group-hover:scale-125 transition-transform duration-700" />
-                
+
                 <div className="relative p-8 space-y-6 h-full flex flex-col">
                   {/* Large Number Badge */}
                   <div className="flex items-start justify-between">
@@ -377,14 +384,14 @@ export default function HomepageClient() {
                     </div>
                     <div className="size-3 rounded-full bg-secondary group-hover:bg-accent-2 transition-colors" />
                   </div>
-                  
+
                   <div className="space-y-3 flex-1">
                     <h3 className="text-2xl font-heading font-bold text-foreground">Analytics & BI</h3>
                     <p className="text-muted-foreground leading-relaxed text-sm">
                       Transform raw data into actionable insights. Clear visibility into operations and markets for informed decision making.
                     </p>
                   </div>
-                  
+
                   <div className="pt-4 border-t border-secondary/10">
                     <span className="text-sm font-semibold text-secondary group-hover:text-accent-2 transition-colors flex items-center gap-2">
                       Learn More
@@ -399,7 +406,7 @@ export default function HomepageClient() {
                 <div className="absolute inset-0 bg-gradient-to-br from-accent/15 via-accent/8 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute top-0 right-0 w-32 h-32 bg-accent/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700" />
                 <div className="absolute bottom-0 left-0 w-24 h-24 bg-success/20 rounded-full blur-2xl translate-y-1/2 -translate-x-1/2 group-hover:scale-125 transition-transform duration-700" />
-                
+
                 <div className="relative p-8 space-y-6 h-full flex flex-col">
                   {/* Large Number Badge */}
                   <div className="flex items-start justify-between">
@@ -408,14 +415,14 @@ export default function HomepageClient() {
                     </div>
                     <div className="size-3 rounded-full bg-accent group-hover:bg-success transition-colors" />
                   </div>
-                  
+
                   <div className="space-y-3 flex-1">
                     <h3 className="text-2xl font-heading font-bold text-foreground">Application Development</h3>
                     <p className="text-muted-foreground leading-relaxed text-sm">
                       Build robust, scalable web and mobile applications using open source technologies. High on UX, secure, and scalable.
                     </p>
                   </div>
-                  
+
                   <div className="pt-4 border-t border-accent/10">
                     <span className="text-sm font-semibold text-accent group-hover:text-success transition-colors flex items-center gap-2">
                       Learn More
@@ -430,7 +437,7 @@ export default function HomepageClient() {
                 <div className="absolute inset-0 bg-gradient-to-br from-success/15 via-success/8 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
                 <div className="absolute top-0 right-0 w-28 h-28 bg-success/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-700" />
                 <div className="absolute bottom-0 left-0 w-20 h-20 bg-accent/20 rounded-full blur-2xl translate-y-1/2 -translate-x-1/2 group-hover:scale-125 transition-transform duration-700" />
-                
+
                 <div className="relative p-8 space-y-6 h-full flex flex-col">
                   {/* Large Number Badge */}
                   <div className="flex items-start justify-between">
@@ -439,14 +446,14 @@ export default function HomepageClient() {
                     </div>
                     <div className="size-3 rounded-full bg-success group-hover:bg-accent transition-colors" />
                   </div>
-                  
+
                   <div className="space-y-3 flex-1">
                     <h3 className="text-2xl font-heading font-bold text-foreground">Automation</h3>
                     <p className="text-muted-foreground leading-relaxed text-sm">
                       Streamline operations and reduce manual efforts. Intelligent automation across business workflows using open source tools.
                     </p>
                   </div>
-                  
+
                   <div className="pt-4 border-t border-success/10">
                     <span className="text-sm font-semibold text-success group-hover:text-accent transition-colors flex items-center gap-2">
                       Learn More
@@ -471,6 +478,9 @@ export default function HomepageClient() {
 
         {/* Testimonial Section */}
         <TestimonialCarousel />
+
+        {/* From The Blueprint Section */}
+        <HomepageBlueprintSection items={blueprintPreviews} />
 
         {/* CTA Section */}
         <CTASection />

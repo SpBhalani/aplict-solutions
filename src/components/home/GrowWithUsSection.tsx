@@ -34,13 +34,13 @@ export default function GrowWithUsSection({ jobs }: GrowWithUsSectionProps) {
               We're Hiring
             </span>
           </div>
-          
+
           <h2 className="text-5xl md:text-7xl font-heading font-medium tracking-tight">
             Grow With <span className="serif italic text-primary">Us.</span>
           </h2>
-          
+
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Join our journey to experience the best environment to enhance your skills and contribute to businesses. 
+            Join our journey to experience the best environment to enhance your skills and contribute to businesses.
             We believe in growing together and creating opportunities for talented individuals.
           </p>
         </div>
@@ -56,7 +56,7 @@ export default function GrowWithUsSection({ jobs }: GrowWithUsSectionProps) {
               >
                 {/* Decorative gradient overlay on hover */}
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
-                
+
                 <div className="relative z-10 space-y-4">
                   {/* Job Title & Department */}
                   <div className="flex items-start justify-between gap-4">
@@ -138,7 +138,7 @@ export default function GrowWithUsSection({ jobs }: GrowWithUsSectionProps) {
               <Icon name="PaperAirplaneIcon" size={20} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
-          
+
           <p className="text-sm text-muted-foreground">
             Don't see a position that matches? <Link href="/career" className="text-primary hover:underline font-semibold">Explore our careers page</Link> or send us your resume.
           </p>
