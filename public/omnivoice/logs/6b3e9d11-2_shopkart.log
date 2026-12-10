@@ -1,0 +1,105 @@
+# call call_01M9FN3PCCT8QHKYHGZ5CMWN3G  2026-12-10T09:38:50
+#------------------------------------------------------------
+[09:38:50.151] 📞 CALL    : Inbound call connected — Line: Customer support (+91 ••••• ••114) | Agent: Support voice agent | Language: Hindi + English
+[09:38:50.420]      · TTS ttfb 107.9ms (turn 1)
+[09:38:50.451] 🔊 AUDIO: bot speaking (turn 1)
+[09:38:55.508] 🤖 BOT  : नमस्ते, ShopKart customer support में आपका स्वागत है. मैं आपकी क्या मदद कर सकती हूँ?
+[09:38:55.812] 🔇 AUDIO: bot stopped after 5.36s (turn 1)
+[09:38:57.088]      · vad open (turn 2)
+[09:38:59.811]      · vad close 2.7s (turn 2)
+[09:38:59.877]      · STT ttfb 266.4ms (turn 2)
+[09:39:00.043]      · decider WAIT (forced: acoustic) p_end=0.05 in 85ms (lang hi, pause 0.28s) → hold
+[09:39:00.436]      · vad open (turn 3)
+[09:39:01.621]      · vad close 1.2s (turn 3)
+[09:39:01.669]      · STT ttfb 248.9ms (turn 3)
+[09:39:02.358]      · decider RESPOND p_end=0.74 in 95ms (lang hi, pause 0.84s) → close
+[09:39:02.360] 👤 USER : अरे मैंने लास्ट वीक में एक ऑर्डर किया था जो अभी तक नहीं आया है
+[09:39:02.420] 🧠 INTENT  : Intent detected — Intent: order_status · delayed delivery | Sentiment: Frustrated (mild)
+[09:39:02.449]      · LLM ttfb 65.1ms (turn 3)
+[09:39:02.778]      · TTS ttfb 105.7ms (turn 3)
+[09:39:02.811] 🔊 AUDIO: bot speaking (turn 3)
+[09:39:02.811]      · voice→voice 1391.2ms (turn 3) · waited 936.8ms (caller_continued)
+[09:39:05.212]      · audio in: 760 frames / 15.2s audio / longest gap 0.14s / level silence…-18 dBFS
+[09:39:08.350] 🤖 BOT  : सॉरी कि आपको इतनी देर हुई. क्या आप अपना order number या registered mobile number बता सकती हैं?
+[09:39:08.812] 🔇 AUDIO: bot stopped after 6.0s (turn 3)
+[09:39:08.812]      · turn end 7392.1ms (turn 3)
+[09:39:11.169]      · vad open (turn 4)
+[09:39:15.480]      · vad close 4.3s (turn 4)
+[09:39:15.570]      · STT ttfb 290.4ms (turn 4)
+[09:39:15.687]      · decider RESPOND p_end=0.5 in 89ms (lang hi, pause 0.32s) → close (before the floor)
+[09:39:15.691] 👤 USER : हाँ ऑर्डर नंबर तो नहीं है मेरे पास लेकिन मैंने यही नंबर जिससे मैं कॉल कर रहा हूँ
+[09:39:15.770]      · LLM ttfb 55.6ms (turn 4)
+[09:39:15.834]      · vad open (turn 5)
+[09:39:15.908]      · TTS ttfb 22.9ms (turn 5)
+[09:39:17.616]      · vad close 1.8s (turn 5)
+[09:39:17.662]      · STT ttfb 246.6ms (turn 5)
+[09:39:17.848]      · decider WAIT (forced: acoustic) p_end=0.06 in 53ms (lang hi, pause 0.26s) → hold
+[09:39:18.339]      · decider RESPOND p_end=0.79 in 83ms (lang hi, pause 0.84s) → close
+[09:39:18.340] 👤 USER : वो इसी से मैंने ऑर्डर किया था
+[09:39:18.342]      · split turn: “वो इसी से मैंने ऑर्डर किया था” (RESPOND) is the rest of “हाँ ऑर्डर नंबर तो नहीं है मेरे पास लेकिन मैंने यही नंबर जिसस”, which got no reply — answered as one turn (RESPOND)
+[09:39:18.400] 🗂️ CRM     : CRM · caller lookup — Match by: Calling number (no order number given) | Customer: Found
+[09:39:18.421]      · LLM ttfb 57.1ms (turn 5)
+[09:39:18.550] 🔌 API     : Orders API · getOrders — Filter: Last 10 days · this phone number | Result: 1 open order · status: In transit
+[09:39:18.933] 🔊 AUDIO: bot speaking (turn 5)
+[09:39:18.933]      · voice→voice 1517.5ms (turn 5) · waited 923.0ms (caller_hesitated)
+[09:39:20.213]      · audio in: 750 frames / 15.0s audio / longest gap 0.13s / level -58…-16 dBFS
+[09:39:26.131] 🔌 API     : Courier tracking API — Parcel: Held at Pune hub | Revised ETA: Today by 6:00 PM
+[09:39:30.025] 🤖 BOT  : एक मिनट रुकिए ने आपके order का status check कर के बताती हूँ. जी, आपका parcel Pune hub पर hold था और आज six pm तक delivery हो जाएगा.
+[09:39:30.654] 🔇 AUDIO: bot stopped after 11.72s (turn 5)
+[09:39:30.654]      · turn end 13239.1ms (turn 5)
+[09:39:31.371]      · vad open (turn 6)
+[09:39:31.779]      · vad close 0.4s (turn 6)
+[09:39:31.822]      · STT ttfb 242.7ms (turn 6)
+[09:39:31.934]      · decider WAIT (forced: acoustic_short) p_end=0.02 in 58ms (lang hi, pause 0.25s) → hold
+[09:39:32.445]      · decider SHORT p_end=0.05 in 101ms (lang hi, pause 0.76s) → close
+[09:39:32.448] 👤 USER : हाँ
+[09:39:32.542]      · LLM ttfb 58.1ms (turn 6)
+[09:39:32.636]      · opener “जी” dropped
+[09:39:32.691]      · vad open (turn 7)
+[09:39:32.714]      · TTS ttfb 67.7ms (turn 7)
+[09:39:36.163]      · vad close 3.5s (turn 7)
+[09:39:36.381]      · STT ttfb 420.4ms (turn 7)
+[09:39:36.402]      · caller spoke again 3952ms after a turn that got no reply — picking up where it left off
+[09:39:36.408]      · reply notes: E1
+[09:39:36.455]      · decider RESPOND p_end=0.69 in 62ms (lang hi, pause 0.43s) → reply already running
+[09:39:36.456] 👤 USER : अच्छा ऐसा है अगर आज नहीं हुआ तो फिर मेरे को रिफ़ंड चाहिए रहेगा
+[09:39:36.502]      · LLM ttfb 80.7ms (turn 7)
+[09:39:36.516] 📚 KB      : Knowledge base lookup — Query: refund policy · delayed delivery | Match: Refund / ticket allowed if not delivered on the promised date | Source: support_policy.pdf
+[09:39:37.141] 🔊 AUDIO: bot speaking (turn 7)
+[09:39:37.141]      · voice→voice 1181.7ms (turn 7)
+[09:39:37.826]      · audio in: 751 frames / 15.0s audio / longest gap 0.19s / level -60…-16 dBFS
+[09:39:49.851] 🔌 API     : Support API · note added — Note: Customer may request refund if not delivered today | Ticket: Not raised (on request only)
+[09:39:52.514] 🤖 BOT  : यह delay delivery side से है और इसके लिए मैं बहुत सॉरी हूँ. ज़्यादातर chances हैं कि आज आपको order मिल जाएगा, पर अगर किसी वजह से आज delivery नहीं होती है और आप refund चाहते हैं, तो प्लीज मुझे दोबारा कॉल करिएगा. मैं ticket raise करने में आपकी पूरी मदद करूँगी.
+[09:39:52.833]      · audio in: 750 frames / 15.0s audio / longest gap 0.14s / level -60…-32 dBFS
+[09:39:53.135] 🔇 AUDIO: bot stopped after 15.99s (turn 7)
+[09:39:53.136]      · turn end 17176.0ms (turn 7)
+[09:39:55.723]      · vad open (turn 8)
+[09:39:56.320]      · vad close 0.6s (turn 8)
+[09:39:56.348]      · STT ttfb 229.3ms (turn 8)
+[09:39:56.823]      · decider RESPOND (forced: timeout) p_end=0.53 in 255ms (lang hi, pause 0.24s) → close
+[09:39:56.825] 👤 USER : ठीक है
+[09:39:56.915]      · LLM ttfb 66.1ms (turn 8)
+[09:39:57.023]      · opener “ठीक है” dropped
+[09:39:57.243]      · TTS ttfb 92.0ms (turn 8)
+[09:39:57.261] 🔊 AUDIO: bot speaking (turn 8)
+[09:39:57.261]      · voice→voice 1141.7ms (turn 8)
+[09:40:02.092] 🤖 BOT  : तो आज शाम तक का इंतज़ार कर लीजिए. क्या मैं आपकी और कोई मदद कर सकती हूँ?
+[09:40:02.455] 🔇 AUDIO: bot stopped after 5.19s (turn 8)
+[09:40:02.456]      · turn end 6336.8ms (turn 8)
+[09:40:03.682]      · vad open (turn 9)
+[09:40:04.205]      · vad close 0.5s (turn 9)
+[09:40:04.240]      · STT ttfb 235.7ms (turn 9)
+[09:40:04.313]      · decider SHORT p_end=0.48 in 65ms (lang hi, pause 0.24s) → close (before the floor)
+[09:40:04.315] 👤 USER : नहीं
+[09:40:04.375] 📊 ANALYSIS: Call analysis — Outcome: Status given; refund option explained | Caller sentiment: Neutral | Escalation: No
+[09:40:04.398]      · LLM ttfb 68.6ms (turn 9)
+[09:40:04.681]      · TTS ttfb 86.6ms (turn 9)
+[09:40:04.697] 🔊 AUDIO: bot speaking (turn 9)
+[09:40:04.697]      · voice→voice 693.0ms (turn 9)
+[09:40:05.789] 🤖 BOT  : ठीक है, थैंक यू.
+[09:40:05.890] 📞 CALL    : Call ended — Result: Completed by agent
+[09:40:06.378] 🔇 AUDIO: bot stopped after 1.68s (turn 9)
+[09:40:06.379]      · turn end 2374.2ms (turn 9)
+[09:40:06.981]      · audio in: 688 frames / 13.8s audio / longest gap 0.16s / level -58…-25 dBFS
+#------------------------------------------------------------
+# call ended

@@ -31,7 +31,7 @@ export default function TermsOfServicePage() {
             Terms of <span className="serif italic text-primary">Service.</span>
           </h1>
           <p className="text-lg text-muted-foreground">
-            Last Updated: January 2026
+            Last Updated: December 2026
           </p>
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function TermsOfServicePage() {
             <div className="space-y-4">
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">4. User Accounts and Information</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                When you submit information through our Website (such as contact forms or career applications), you agree to:
+                When you submit information through our Website (such as contact forms, career applications, or applications to our programs), you agree to:
               </p>
               <ul className="list-disc list-inside space-y-2 text-muted-foreground ml-4">
                 <li>Provide accurate, current, and complete information</li>
@@ -161,9 +161,78 @@ export default function TermsOfServicePage() {
               </p>
             </div>
 
+            {/* Programs */}
+            <div className="space-y-4">
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">7. Beta, Pilot, and Early-Access Programs</h2>
+              <div className="space-y-6">
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.1 Program Terms</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    From time to time we may offer beta, pilot, trial, proof-of-concept, or early-access programs (each a "Program"). Each Program may have its own offer, statement of work, or program terms ("Program Terms"). These Terms apply to every Program; if the Program Terms conflict with these Terms, the Program Terms prevail for that Program.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.2 Eligibility and Selection</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Programs are offered to businesses, not consumers, and may be limited by region, business type, capacity, or other criteria stated on the Program page. Submitting an application does not guarantee a place. We may accept or decline any application at our discretion, and may ask for further information to confirm eligibility.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.3 Pre-Release Nature</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Program offerings are pre-release. Features, availability, performance, and pricing may change, be limited, or be withdrawn during or after the Program. Unless the Program Terms say otherwise, no service levels or uptime commitments apply, and you should not rely on a Program offering as the only means of carrying out business-critical activities.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.4 Fees, Duration, and Refunds</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Any Program fee, the scope it covers, the Program duration or usage limits, and any refund or credit conditions are those stated in the Program Terms or offer you accept. Unless stated otherwise, fees are quoted for the region stated in the offer and exclude applicable taxes.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.5 Your Responsibilities</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    You are responsible for how you use a Program offering with your own customers, staff, and data. This includes giving any notices and obtaining any consents required by law before we contact or process information about your customers or end users on your behalf (for example for calls, messages, or recordings), complying with applicable telecommunications, marketing, and do-not-disturb rules, and providing only data you are entitled to share with us.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.6 Automated and AI-Generated Output</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Some of our solutions use artificial intelligence or automation. Their output may be inaccurate, incomplete, or unsuitable for a particular situation. You remain responsible for reviewing how such solutions are configured and used, for keeping suitable human oversight and escalation in place, and for decisions you make based on their output.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.7 Feedback and Results</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    We may ask for feedback during a Program. You grant us the right to use feedback you provide to improve our products and services without obligation to you. We may use aggregated or anonymized usage and performance information that does not identify you. We will only name you publicly or publish your results (for example as a case study) as agreed in the Program Terms or with your permission.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.8 Confidentiality</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Information we share with you about a Program that is not public, including pricing, roadmaps, and pre-release features, is confidential and may be used only to evaluate and take part in the Program.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">7.9 Ending a Program</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Either party may end participation in a Program as set out in the Program Terms. We may also suspend or end a Program, or your participation in it, if required for legal, security, or operational reasons, or if these Terms or the Program Terms are breached.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Demonstrations */}
+            <div className="space-y-4">
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">8. Demonstrations and Sample Content</h2>
+              <p className="text-muted-foreground leading-relaxed">
+                Demonstrations, sample recordings, transcripts, logs, case studies, and figures on our Website are provided to illustrate capability. Unless stated otherwise, businesses, people, and details used in demonstrations are fictional, and actions shown may be illustrative. Results described for one customer or campaign are not a promise of similar results; individual results vary.
+              </p>
+            </div>
+
             {/* Disclaimer of Warranties */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">7. Disclaimer of Warranties</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">9. Disclaimer of Warranties</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 OUR WEBSITE AND SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
               </p>
@@ -179,7 +248,7 @@ export default function TermsOfServicePage() {
 
             {/* Limitation of Liability */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">8. Limitation of Liability</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">10. Limitation of Liability</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL APLICT SOLUTIONS, ITS AFFILIATES, DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, OR LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO:
               </p>
@@ -196,7 +265,7 @@ export default function TermsOfServicePage() {
 
             {/* Indemnification */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">9. Indemnification</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">11. Indemnification</h2>
               <p className="text-muted-foreground leading-relaxed">
                 You agree to indemnify, defend, and hold harmless Aplict Solutions and its affiliates, directors, officers, employees, agents, and licensors from and against any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising out of or relating to: (a) your use of our Services, (b) your violation of these Terms, (c) your violation of any rights of another party, or (d) any content you submit or transmit through our Services.
               </p>
@@ -204,7 +273,7 @@ export default function TermsOfServicePage() {
 
             {/* Termination */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">10. Termination</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">12. Termination</h2>
               <p className="text-muted-foreground leading-relaxed">
                 We may terminate or suspend your access to our Services immediately, without prior notice or liability, for any reason, including if you breach these Terms. Upon termination, your right to use our Services will cease immediately. All provisions of these Terms that by their nature should survive termination shall survive, including ownership provisions, warranty disclaimers, indemnity, and limitations of liability.
               </p>
@@ -212,18 +281,18 @@ export default function TermsOfServicePage() {
 
             {/* Governing Law */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">11. Governing Law and Dispute Resolution</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">13. Governing Law and Dispute Resolution</h2>
               
               <div className="space-y-6">
                 <div>
-                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">11.1 Governing Law</h3>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">13.1 Governing Law</h3>
                   <p className="text-muted-foreground leading-relaxed">
                     These Terms shall be governed by and construed in accordance with the laws of India, without regard to its conflict of law provisions. The courts of Surat, Gujarat, India shall have exclusive jurisdiction over any disputes arising out of or relating to these Terms.
                   </p>
                 </div>
 
                 <div>
-                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">11.2 Dispute Resolution</h3>
+                  <h3 className="text-xl font-heading font-bold text-foreground mb-3">13.2 Dispute Resolution</h3>
                   <p className="text-muted-foreground leading-relaxed">
                     In the event of any dispute, controversy, or claim arising out of or relating to these Terms, the parties shall first attempt to resolve the dispute through good faith negotiations. If the dispute cannot be resolved through negotiations within thirty (30) days, the parties agree to submit the dispute to binding arbitration in accordance with the Arbitration and Conciliation Act, 2015, or to the exclusive jurisdiction of the courts in Surat, Gujarat, India.
                   </p>
@@ -233,7 +302,7 @@ export default function TermsOfServicePage() {
 
             {/* Severability */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">12. Severability</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">14. Severability</h2>
               <p className="text-muted-foreground leading-relaxed">
                 If any provision of these Terms is found to be invalid, illegal, or unenforceable by a court of competent jurisdiction, such provision shall be modified to the minimum extent necessary to make it valid, legal, and enforceable, or if such modification is not possible, it shall be severed from these Terms. The remaining provisions shall remain in full force and effect.
               </p>
@@ -241,15 +310,15 @@ export default function TermsOfServicePage() {
 
             {/* Entire Agreement */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">13. Entire Agreement</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">15. Entire Agreement</h2>
               <p className="text-muted-foreground leading-relaxed">
-                These Terms, together with our Privacy Policy, constitute the entire agreement between you and Aplict Solutions regarding your use of our Website and Services and supersede all prior agreements and understandings, whether written or oral.
+                These Terms, together with our Privacy Policy and any Program Terms or separate written agreement described above, constitute the entire agreement between you and Aplict Solutions regarding your use of our Website and Services and supersede all prior agreements and understandings, whether written or oral.
               </p>
             </div>
 
             {/* Changes to Terms */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">14. Changes to Terms</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">16. Changes to Terms</h2>
               <p className="text-muted-foreground leading-relaxed">
                 We reserve the right to modify these Terms at any time. We will notify you of any material changes by posting the updated Terms on this page and updating the "Last Updated" date. Your continued use of our Services after such modifications constitutes your acceptance of the updated Terms. If you do not agree to the modified Terms, you must stop using our Services.
               </p>
@@ -257,7 +326,7 @@ export default function TermsOfServicePage() {
 
             {/* Waiver */}
             <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">15. Waiver</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">17. Waiver</h2>
               <p className="text-muted-foreground leading-relaxed">
                 No waiver of any term or condition of these Terms shall be deemed a further or continuing waiver of such term or condition or any other term or condition. Any failure to assert a right or provision under these Terms shall not constitute a waiver of such right or provision.
               </p>
@@ -265,7 +334,7 @@ export default function TermsOfServicePage() {
 
             {/* Contact Information */}
             <div className="space-y-4 pt-8 border-t border-border">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">16. Contact Information</h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">18. Contact Information</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 If you have any questions about these Terms of Service, please contact us:
               </p>

@@ -1,0 +1,91 @@
+# call call_01M9FKXZMK2HWFJS0Y2AA9Z25Y  2026-12-10T09:18:14
+#------------------------------------------------------------
+[09:18:15.035] 📞 CALL    : Inbound call connected — Line: Clinic front desk (+91 ••••• ••210) | Agent: Reception voice agent | Language: Hindi + English (Hinglish)
+[09:18:15.269]      · TTS ttfb 99.2ms (turn 1)
+[09:18:15.335] 🔊 AUDIO: bot speaking (turn 1)
+[09:18:21.236] 🤖 BOT  : नमस्ते, Sunrise Skin and Child Clinic में आपका स्वागत है. बताइए, मैं आपकी कैसे मदद कर सकती हूँ?
+[09:18:21.576] 🔇 AUDIO: bot stopped after 6.24s (turn 1)
+[09:18:22.827]      · vad open (turn 2)
+[09:18:24.967]      · vad close 2.1s (turn 2)
+[09:18:25.047]      · STT ttfb 281.3ms (turn 2)
+[09:18:25.345]      · decider RESPOND (forced: timeout) p_end=0.19 in 252ms (lang hi, pause 0.33s) → reply already running
+[09:18:25.347] 👤 USER : मेरे को स्किन केयर रिलेटेड ट्रीटमेंट चाहिए
+[09:18:25.407] 🧠 INTENT  : Intent detected — Intent: book_appointment | Department: Dermatology / skin care
+[09:18:25.557] 📚 KB      : Knowledge base lookup — Query: skin care treatment · doctor availability | Match: Dr. Rao · Dermatology · OPD tomorrow | Source: clinic_doctors.xlsx
+[09:18:25.572]      · LLM ttfb 308.3ms (turn 2)
+[09:18:25.707] 🔌 API     : Calendar API · getSlots — Doctor: Dr. Rao | Date: Tomorrow | Free slots: 10:30 AM, 4:00 PM
+[09:18:26.242]      · TTS ttfb 107.2ms (turn 2)
+[09:18:26.252] 🔊 AUDIO: bot speaking (turn 2)
+[09:18:26.252]      · voice→voice 1486.9ms (turn 2)
+[09:18:30.654]      · audio in: 776 frames / 15.5s audio / longest gap 0.23s / level silence…-21 dBFS
+[09:18:35.653] 🤖 BOT  : कल Dr. Rao skin patients को देखेंगी. कल के लिए ten thirty am और four pm के दो free slots अवेलेबल हैं, आपको कौन सा time चाहिए?
+[09:18:36.254] 🔇 AUDIO: bot stopped after 10.00s (turn 2)
+[09:18:36.254]      · turn end 11489.0ms (turn 2)
+[09:18:37.144]      · vad open (turn 3)
+[09:18:38.982]      · vad close 1.8s (turn 3)
+[09:18:38.985]      · STT ttfb 231.6ms (turn 3)
+[09:18:39.078]      · decider RESPOND p_end=0.76 in 52ms (lang hi, pause 0.24s) → close (before the floor)
+[09:18:39.081] 👤 USER : सिर्फ दो ही स्लॉट्स अवेलेबल हैं क्या
+[09:18:39.141] 🔌 API     : Calendar API · recheck slots — Doctor: Dr. Rao | Free slots: 2 (10:30 AM, 4:00 PM)
+[09:18:39.146]      · LLM ttfb 56.1ms (turn 3)
+[09:18:39.240]      · opener “हां” dropped
+[09:18:39.546]      · TTS ttfb 110.5ms (turn 3)
+[09:18:39.573] 🔊 AUDIO: bot speaking (turn 3)
+[09:18:39.573]      · voice→voice 820.2ms (turn 3)
+[09:18:45.672]      · audio in: 751 frames / 15.0s audio / longest gap 0.15s / level -57…-19 dBFS
+[09:18:46.874] 🤖 BOT  : कल के लिए बस यही दो slots खाली हैं. आपको ten thirty am या four pm में से कौन सा time ठीक रहेगा?
+[09:18:47.334] 🔇 AUDIO: bot stopped after 7.76s (turn 3)
+[09:18:47.334]      · turn end 8581.3ms (turn 3)
+[09:18:48.819]      · vad open (turn 4)
+[09:18:50.798]      · vad close 2.0s (turn 4)
+[09:18:50.955]      · STT ttfb 358.6ms (turn 4)
+[09:18:51.045]      · decider RESPOND p_end=0.75 in 69ms (lang hi, pause 0.38s) → reply already running
+[09:18:51.047] 👤 USER : और फिर फोर पी एम वाला रस सही है
+[09:18:51.107] 🔌 API     : Calendar API · holdSlot — Slot: Tomorrow · 4:00 PM | Hold: 5 min (tentative)
+[09:18:51.128]      · LLM ttfb 65.7ms (turn 4)
+[09:18:51.423]      · TTS ttfb 94.4ms (turn 4)
+[09:18:51.452] 🔊 AUDIO: bot speaking (turn 4)
+[09:18:51.453]      · voice→voice 856.6ms (turn 4)
+[09:18:56.991] 🤖 BOT  : ठीक है, four pm का slot confirm कर देता हूँ. आपका नाम क्या है?
+[09:18:57.213] 🔇 AUDIO: bot stopped after 5.76s (turn 4)
+[09:18:57.213]      · turn end 6617.1ms (turn 4)
+[09:18:58.325]      · vad open (turn 5)
+[09:18:58.977]      · vad close 0.7s (turn 5)
+[09:18:59.026]      · STT ttfb 248.8ms (turn 5)
+[09:18:59.087]      · decider RESPOND p_end=0.71 in 52ms (lang hi, pause 0.26s) → close (before the floor)
+[09:18:59.091] 👤 USER : Smith
+[09:18:59.151] 🗂️ CRM     : CRM · upsert patient — Name: Smith | Phone: Caller ID | Source: Inbound call
+[09:18:59.185]      · LLM ttfb 63.0ms (turn 5)
+[09:18:59.301] 📚 KB      : Knowledge base lookup — Query: consultation fee · dermatology | Match: ₹500 first consultation | Source: clinic_fees.pdf
+[09:18:59.496]      · TTS ttfb 111.4ms (turn 5)
+[09:18:59.539] 🔊 AUDIO: bot speaking (turn 5)
+[09:18:59.539]      · voice→voice 762.4ms (turn 5)
+[09:19:01.899]      · audio in: 751 frames / 15.0s audio / longest gap 0.13s / level -54…-23 dBFS
+[09:19:06.075] 🔌 API     : Calendar API · confirmBooking — Slot: Tomorrow · 4:00 PM · Dr. Rao | Patient: Smith | Booking: Confirmed
+[09:19:06.975] 💬 WHATSAPP: WhatsApp · template sent — Template: appointment_details | To: Caller number | Content: Date, time, clinic location
+[09:19:07.975] 💬 WHATSAPP: WhatsApp · delivered — Status: Delivered
+[09:19:10.824] 🤖 BOT  : Smith, ठीक है. Appointment details और clinic location आपको WhatsApp पर भेज दी जाएगी. Consultation fee five hundred rupees है. क्या आपको कुछ और पूछना है?
+[09:19:11.213] 🔇 AUDIO: bot stopped after 11.67s (turn 5)
+[09:19:11.213]      · turn end 12436.6ms (turn 5)
+[09:19:12.486]      · vad open (turn 6)
+[09:19:12.836]      · vad close 0.4s (turn 6)
+[09:19:12.883]      · STT ttfb 247.0ms (turn 6)
+[09:19:12.989]      · decider WAIT (forced: acoustic_short) p_end=0.04 in 52ms (lang hi, pause 0.25s) → hold
+[09:19:13.100]      · vad open (turn 7)
+[09:19:13.520]      · vad close 0.4s (turn 7)
+[09:19:13.555]      · STT ttfb 235.5ms (turn 7)
+[09:19:13.638]      · decider SHORT p_end=0.62 in 77ms (lang hi, pause 0.24s) → close (before the floor)
+[09:19:13.641] 👤 USER : नहीं ठीक है
+[09:19:13.701] 📊 ANALYSIS: Call analysis — Outcome: Appointment booked | Caller sentiment: Neutral–positive | Follow-up: None required
+[09:19:13.759]      · LLM ttfb 106.9ms (turn 7)
+[09:19:13.827]      · opener “ठीक है” dropped
+[09:19:14.092]      · TTS ttfb 98.2ms (turn 7)
+[09:19:14.136] 🔊 AUDIO: bot speaking (turn 7)
+[09:19:14.136]      · voice→voice 816.5ms (turn 7)
+[09:19:16.349] 🤖 BOT  : Smith. थैंक यू, Have a nice day!
+[09:19:16.377] 📞 CALL    : Call ended — Result: Completed by agent
+[09:19:16.855] 🔇 AUDIO: bot stopped after 2.72s (turn 7)
+[09:19:16.855]      · turn end 3535.7ms (turn 7)
+[09:19:17.442]      · audio in: 680 frames / 13.6s audio / longest gap 0.18s / level -56…-24 dBFS
+#------------------------------------------------------------
+# call ended

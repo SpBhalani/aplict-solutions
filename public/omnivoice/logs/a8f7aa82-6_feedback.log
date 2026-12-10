@@ -1,0 +1,123 @@
+# call call_01M9FQGX8JJRPTMFH9KTHBAC3E  2026-12-10T10:21:00
+#------------------------------------------------------------
+[10:21:00.110] 📞 CALL    : Outbound call placed — Campaign: Post-purchase feedback | Customer: Hitesh | Agent: Customer experience voice agent
+[10:21:00.581]      · TTS ttfb 99.2ms (turn 1)
+[10:21:00.610] 🗂️ CRM     : CRM · customer context loaded — Customer: Hitesh | Vehicle: Zenith Neo SUV | Stage: Recent purchase
+[10:21:00.610] 🔊 AUDIO: bot speaking (turn 1)
+[10:21:03.508] 🤖 BOT  : नमस्ते, क्या मैं Hitesh जी से बात कर रही हूँ?
+[10:21:04.009] 🔇 AUDIO: bot stopped after 3.4s (turn 1)
+[10:21:05.093]      · vad open (turn 2)
+[10:21:05.873]      · vad close 0.8s (turn 2)
+[10:21:05.899]      · STT ttfb 226.6ms (turn 2)
+[10:21:05.973]      · decider RESPOND p_end=0.45 in 65ms (lang hi, pause 0.23s) → close (before the floor)
+[10:21:05.976] 👤 USER : हाँ बोलिए
+[10:21:06.036] 🧠 INTENT  : Call state — Reached: Yes · identity confirmed
+[10:21:06.041]      · LLM ttfb 52.0ms (turn 2)
+[10:21:06.390]      · TTS ttfb 109.7ms (turn 2)
+[10:21:06.412] 🔊 AUDIO: bot speaking (turn 2)
+[10:21:06.412]      · voice→voice 740.1ms (turn 2)
+[10:21:14.276] 🤖 BOT  : Congratulations Hitesh जी, आपकी Zenith Neo SUV की purchase के लिए। क्या आपके पास feedback देने के लिए two or three minutes होंगे?
+[10:21:14.770] 🔇 AUDIO: bot stopped after 8.36s (turn 2)
+[10:21:14.771]      · turn end 9098.5ms (turn 2)
+[10:21:15.421]      · audio in: 761 frames / 15.2s audio / longest gap 0.04s / level silence…-13 dBFS
+[10:21:16.269]      · vad open (turn 3)
+[10:21:17.388]      · vad close 1.1s (turn 3)
+[10:21:17.434]      · STT ttfb 246.0ms (turn 3)
+[10:21:17.578]      · decider RESPOND p_end=0.45 in 137ms (lang hi, pause 0.25s) → reply already running
+[10:21:17.579] 👤 USER : हाँ हाँ बताइए
+[10:21:17.627]      · LLM ttfb 75.6ms (turn 3)
+[10:21:17.792]      · two questions: “आपकी car के साथ सब ठीक चल रहा है?” — asked for one question
+[10:21:17.836]      · reply notes: regen
+[10:21:18.083]      · TTS ttfb 104.3ms (turn 3)
+[10:21:18.092] 🔊 AUDIO: bot speaking (turn 3)
+[10:21:18.092]      · voice→voice 904.9ms (turn 3)
+[10:21:20.290] 🤖 BOT  : आपकी driving experience कैसी रही?
+[10:21:20.774] 🔇 AUDIO: bot stopped after 2.68s (turn 3)
+[10:21:20.775]      · turn end 3588.1ms (turn 3)
+[10:21:23.206]      · vad open (turn 4)
+[10:21:24.494]      · vad close 1.3s (turn 4)
+[10:21:24.542]      · STT ttfb 247.5ms (turn 4)
+[10:21:24.665]      · vad open (turn 5)
+[10:21:29.440]      · vad close 4.8s (turn 5)
+[10:21:29.528]      · STT ttfb 288.4ms (turn 5)
+[10:21:29.673]      · decider WAIT (forced: acoustic) p_end=0.32 in 46ms (lang hi, pause 0.30s) → hold
+[10:21:30.173]      · decider RESPOND p_end=0.84 in 89ms (lang hi, pause 0.84s) → close
+[10:21:30.176] 👤 USER : हाँ गाड़ी तो अच्छी है बस एक दिक्कत आ रही है टच स्क्रीन जो है वो कभी कभी हैंग हो जाता है
+[10:21:30.236] 🧠 INTENT  : Issue detected — Category: Touchscreen hangs intermittently | Sentiment: Mostly positive · one issue
+[10:21:30.263]      · LLM ttfb 62.3ms (turn 5)
+[10:21:30.386] 📚 KB      : Knowledge base lookup — Query: touchscreen hang · Zenith Neo | Match: Known issue · free software update at service centre | Source: service_bulletins.pdf
+[10:21:30.439]      · audio in: 751 frames / 15.0s audio / longest gap 0.03s / level -78…-21 dBFS
+[10:21:30.536] 🔌 API     : Service API · getSlots — Centre: Preferred service centre | Saturday: Morning slots open
+[10:21:30.643]      · TTS ttfb 96.8ms (turn 5)
+[10:21:30.659] 🔊 AUDIO: bot speaking (turn 5)
+[10:21:30.659]      · voice→voice 1419.6ms (turn 5) · waited 933.2ms (caller_hesitated)
+[10:21:40.934] 🤖 BOT  : सॉरी कि आपको यह problem आई। यह एक known issue है और इसके लिए service centre पर एक free software update अवेलेबल है। क्या मैं आपके लिए Saturday at ten am का appointment book कर दूँ?
+[10:21:41.332] 🔇 AUDIO: bot stopped after 10.67s (turn 5)
+[10:21:41.332]      · turn end 12092.5ms (turn 5)
+[10:21:43.230]      · vad open (turn 6)
+[10:21:45.439]      · audio in: 750 frames / 15.0s audio / longest gap 0.18s / level -78…-22 dBFS
+[10:21:45.708]      · vad close 2.5s (turn 6)
+[10:21:45.732]      · STT ttfb 224.0ms (turn 6)
+[10:21:45.862]      · decider WAIT (forced: acoustic) p_end=0.01 in 67ms (lang hi, pause 0.23s) → hold
+[10:21:45.953]      · vad open (turn 7)
+[10:21:46.365]      · vad close 0.4s (turn 7)
+[10:21:46.391]      · STT ttfb 227.0ms (turn 7)
+[10:21:46.536]      · vad open (turn 8)
+[10:21:49.068]      · vad close 2.5s (turn 8)
+[10:21:49.161]      · STT ttfb 292.8ms (turn 8)
+[10:21:49.228]      · reply notes: question
+[10:21:49.411]      · LLM ttfb 175.7ms (turn 8)
+[10:21:49.585]      · TTS ttfb 59.5ms (turn 8)
+[10:21:49.822]      · decider RESPOND p_end=0.83 in 82ms (lang hi, pause 0.87s) → close
+[10:21:49.825] 👤 USER : सैटरडे को कितनी तारीख रहेगी द चलेगा सैटरडे को सुबह को मैं आ जाऊँगा
+[10:21:49.842]      · reply notes: question
+[10:21:49.885] 🔌 API     : Calendar lookup — Saturday: 12 December
+[10:21:50.334] 🔊 AUDIO: bot speaking (turn 8)
+[10:21:50.334]      · voice→voice 1467.0ms (turn 8) · waited 953.7ms (caller_continued)
+[10:21:55.477] 🤖 BOT  : इस Saturday को twelve December रहेगा। तो मैं ten am का appointment confirm कर दूँ?
+[10:21:56.054] 🔇 AUDIO: bot stopped after 5.72s (turn 8)
+[10:21:56.055]      · turn end 7187.3ms (turn 8)
+[10:21:57.311]      · vad open (turn 9)
+[10:21:57.709]      · vad close 0.4s (turn 9)
+[10:21:57.735]      · STT ttfb 226.2ms (turn 9)
+[10:21:57.864]      · decider WAIT (forced: acoustic_short) p_end=0.08 in 66ms (lang hi, pause 0.24s) → hold
+[10:21:57.995]      · vad open (turn 10)
+[10:21:58.407]      · vad close 0.4s (turn 10)
+[10:21:58.425]      · STT ttfb 218.8ms (turn 10)
+[10:21:58.523]      · decider RESPOND p_end=0.34 in 73ms (lang hi, pause 0.24s) → close (before the floor)
+[10:21:58.527] 👤 USER : हाँ कंट
+[10:21:58.668]      · LLM ttfb 121.3ms (turn 10)
+[10:22:00.210] 🔌 API     : Service API · bookAppointment — Service: Free software update | Slot: Saturday 12 Dec · 10:00 AM
+[10:22:00.239]      · TTS ttfb 96.8ms (turn 10)
+[10:22:00.259] 🔊 AUDIO: bot speaking (turn 10)
+[10:22:00.259]      · voice→voice 853.4ms (turn 10)
+[10:22:01.661]      · audio in: 751 frames / 15.0s audio / longest gap 0.11s / level -73…-21 dBFS
+[10:22:09.840] 💬 WHATSAPP: WhatsApp · template sent — Template: service_appointment_details | To: Customer number
+[10:22:11.040] 💬 WHATSAPP: WhatsApp · delivered — Status: Delivered
+[10:22:13.887] 🤖 BOT  : ठीक है, Saturday twelve December at ten am का appointment confirm हो गया। आपकी appointment details WhatsApp पर भेज दी जाएँगी। क्या आप मुझे one to ten के बीच में एक recommendation score दे सकते हैं?
+[10:22:14.217] 🔇 AUDIO: bot stopped after 13.96s (turn 10)
+[10:22:14.217]      · turn end 14811.9ms (turn 10)
+[10:22:17.056]      · vad open (turn 11)
+[10:22:17.243]      · vad close 0.2s (turn 11)
+[10:22:17.276]      · STT ttfb 233.6ms (turn 11)
+[10:22:17.399]      · decider WAIT (forced: filler) p_end=0.0 in 101ms (lang hi, pause 0.24s) → hold
+[10:22:18.261]      · audio in: 750 frames / 15.0s audio / longest gap 0.04s / level -78…-19 dBFS
+[10:22:18.360]      · vad open (turn 12)
+[10:22:19.163]      · vad close 0.8s (turn 12)
+[10:22:19.191]      · STT ttfb 254.6ms (turn 12)
+[10:22:19.278]      · decider RESPOND p_end=0.47 in 59ms (lang hi, pause 0.25s) → close (before the floor)
+[10:22:19.281] 👤 USER : हम्म eight
+[10:22:19.286]      · repeat counter (shadow): phrase closer ×3 +fact #fe106d68
+[10:22:19.341] 🗂️ CRM     : CRM · survey score saved — Recommendation score: 8 / 10 | Issue: Touchscreen · service booked
+[10:22:19.434]      · LLM ttfb 137.8ms (turn 12)
+[10:22:19.718]      · TTS ttfb 98.2ms (turn 12)
+[10:22:19.747] 🔊 AUDIO: bot speaking (turn 12)
+[10:22:19.747]      · voice→voice 811.7ms (turn 12)
+[10:22:23.365] 📊 ANALYSIS: Call analysis — Outcome: Service booked; score 8/10 | Sentiment: Positive | Follow-up: Check after update
+[10:22:23.365] 📞 CALL    : Call ended — Result: Completed by agent
+[10:22:23.445] 🤖 BOT  : eight, बहुत शुक्रिया। ठीक है, हैव अ नाइस डे। थैंक यू।
+[10:22:23.784] 🔇 AUDIO: bot stopped after 4.04s (turn 12)
+[10:22:23.784]      · turn end 4848.9ms (turn 12)
+[10:22:24.419]      · audio in: 287 frames / 5.7s audio / longest gap 0.1s / level -72…-17 dBFS
+#------------------------------------------------------------
+# call ended

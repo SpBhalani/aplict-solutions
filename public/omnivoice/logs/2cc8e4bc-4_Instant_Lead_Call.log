@@ -1,0 +1,205 @@
+# call call_01M9FQ4NTYFKK6SV1YQVAJKQF5  2026-12-10T10:14:19
+#------------------------------------------------------------
+[10:14:19.624] 📞 CALL    : Outbound call placed — Campaign: Instant lead call · Data Analytics Weekend Program | Lead: Rohit · website enquiry | Agent: Admissions voice agent
+[10:14:20.089]      · TTS ttfb 89.8ms (turn 1)
+[10:14:20.124] 🗂️ CRM     : CRM · lead context loaded — Lead: Rohit | Source: Website enquiry form | Interest: Data Analytics Weekend Program
+[10:14:20.124] 🔊 AUDIO: bot speaking (turn 1)
+[10:14:22.625] 🤖 BOT  : नमस्ते, क्या मैं रोहित जी से बात कर राहा हूँ?
+[10:14:22.805] 🔇 AUDIO: bot stopped after 2.68s (turn 1)
+[10:14:24.156]      · vad open (turn 2)
+[10:14:24.770]      · vad close 0.6s (turn 2)
+[10:14:24.799]      · STT ttfb 230.1ms (turn 2)
+[10:14:24.926]      · decider WAIT (forced: acoustic_short) p_end=0.04 in 49ms (lang hi, pause 0.28s) → hold
+[10:14:25.528]      · decider RESPOND p_end=0.74 in 90ms (lang hi, pause 0.86s) → close
+[10:14:25.531] 👤 USER : हाँ बोलिए
+[10:14:25.591] 🧠 INTENT  : Call state — Reached: Yes · identity confirmed
+[10:14:25.607]      · LLM ttfb 57.2ms (turn 2)
+[10:14:25.924]      · TTS ttfb 88.8ms (turn 2)
+[10:14:25.969] 🔊 AUDIO: bot speaking (turn 2)
+[10:14:25.969]      · voice→voice 1400.1ms (turn 2) · waited 958.3ms (caller_hesitated)
+[10:14:34.940]      · audio in: 759 frames / 15.2s audio / longest gap 0.12s / level silence…-15 dBFS
+[10:14:35.575] 🤖 BOT  : रोहित जी, मैं BrightPath Academy से अंकित बात कर रहा हूँ। आपने हमारी website पर Data Analytics Weekend Program के लिए enquiry की थी। क्या आपके पास two minutes हैं?
+[10:14:35.846] 🔇 AUDIO: bot stopped after 9.88s (turn 2)
+[10:14:35.846]      · turn end 11277.1ms (turn 2)
+[10:14:37.910]      · vad open (turn 3)
+[10:14:40.260]      · vad close 2.4s (turn 3)
+[10:14:40.369]      · STT ttfb 309.3ms (turn 3)
+[10:14:40.444]      · decider WAIT (forced: acoustic) p_end=0.25 in 53ms (lang hi, pause 0.33s) → hold
+[10:14:40.462]      · LLM ttfb 41.3ms (turn 3)
+[10:14:41.037]      · decider RESPOND p_end=0.84 in 87ms (lang hi, pause 0.89s) → close
+[10:14:41.039] 👤 USER : हाँ पर जल्दी बताइए ऑफिस में हूँ अभी मैं
+[10:14:41.099] 🧠 INTENT  : Caller note — Availability: Short on time (at office) | Action: Keep pitch brief
+[10:14:41.444]      · TTS ttfb 92.8ms (turn 3)
+[10:14:41.459] 🔊 AUDIO: bot speaking (turn 3)
+[10:14:41.459]      · voice→voice 1399.6ms (turn 3) · waited 977.5ms (caller_hesitated)
+[10:14:49.976]      · audio in: 752 frames / 15.0s audio / longest gap 0.11s / level -75…-20 dBFS
+[10:14:52.379] 🤖 BOT  : कोई बात नहीं। बस यह बताने के लिए call किया था कि यह program four months का है, जो Saturday और Sunday mornings को होता है। हर class की recording भी मिल जाएगी। क्या आप अभी career switch करने का सोच रहे हैं?
+[10:14:52.690] 🔇 AUDIO: bot stopped after 11.23s (turn 3)
+[10:14:52.690]      · turn end 12630.9ms (turn 3)
+[10:14:52.824] 📚 KB      : Knowledge base lookup — Query: program duration · schedule | Match: 4 months · Sat & Sun mornings · recordings available | Source: program_faq.pdf
+[10:14:54.621]      · vad open (turn 4)
+[10:14:56.253]      · vad close 1.6s (turn 4)
+[10:14:56.480]      · STT ttfb 427.3ms (turn 4)
+[10:14:56.549]      · decider WAIT (forced: acoustic) p_end=0.03 in 61ms (lang hi, pause 0.43s) → hold
+[10:14:56.559]      · LLM ttfb 46.9ms (turn 4)
+[10:14:56.775]      · vad open (turn 5)
+[10:14:59.839]      · vad close 3.1s (turn 5)
+[10:14:59.887]      · STT ttfb 249.7ms (turn 5)
+[10:15:00.588]      · decider RESPOND p_end=0.78 in 93ms (lang hi, pause 0.85s) → close
+[10:15:00.591] 👤 USER : हाँ अभी सोच तो रहा हूँ पर ऑफिस के साथ कैसे मैनेज करूँगा वो भी दिक्कतें हैं
+[10:15:00.592]      · caller spoke again 4102ms after a turn that got no reply — picking up where it left off
+[10:15:00.600]      · reply notes: question, E1
+[10:15:00.651] 🧠 INTENT  : Objection detected — Type: Time / schedule with job | Handling: Weekend batches + recordings
+[10:15:00.736]      · LLM ttfb 119.6ms (turn 5)
+[10:15:01.045]      · TTS ttfb 86.0ms (turn 5)
+[10:15:01.059] 🔊 AUDIO: bot speaking (turn 5)
+[10:15:01.059]      · voice→voice 1422.3ms (turn 5) · waited 950.6ms (caller_continued)
+[10:15:04.983]      · audio in: 750 frames / 15.0s audio / longest gap 0.12s / level -76…-23 dBFS
+[10:15:11.013] 🤖 BOT  : आपकी schedule की tension मैं समझ सकता हूँ। यह program Saturday और Sunday mornings को है, तो office के साथ manage करना आसान रहेगा। हर class की recording भी मिल जाएगी। ठीक है ना?
+[10:15:11.331] 🔇 AUDIO: bot stopped after 10.27s (turn 5)
+[10:15:11.331]      · turn end 11693.9ms (turn 5)
+[10:15:13.153]      · vad open (turn 6)
+[10:15:14.911]      · vad close 1.8s (turn 6)
+[10:15:14.939]      · STT ttfb 228.7ms (turn 6)
+[10:15:15.077]      · decider WAIT (forced: acoustic) p_end=0.01 in 126ms (lang hi, pause 0.24s) → hold
+[10:15:15.115]      · LLM ttfb 25.4ms (turn 6)
+[10:15:15.461]      · vad open (turn 7)
+[10:15:17.152]      · vad close 1.7s (turn 7)
+[10:15:17.180]      · STT ttfb 228.3ms (turn 7)
+[10:15:17.249]      · decider RESPOND p_end=0.47 in 63ms (lang hi, pause 0.23s) → close (before the floor)
+[10:15:17.251]      · caller spoke again 2185ms after a turn that got no reply — picking up where it left off
+[10:15:17.252] 👤 USER : वैसे तो ठीक ही लग रहा है फीस कितनी है आपकी
+[10:15:17.256]      · reply notes: question, E1
+[10:15:17.312] 📚 KB      : Knowledge base lookup — Query: fee · EMI | Match: ₹59,000 · 12-month no-interest EMI from about ₹4,900/month | Source: fees_emi.xlsx
+[10:15:17.370]      · LLM ttfb 103.8ms (turn 7)
+[10:15:17.799]      · TTS ttfb 94.9ms (turn 7)
+[10:15:17.817] 🔊 AUDIO: bot speaking (turn 7)
+[10:15:17.817]      · voice→voice 866.3ms (turn 7)
+[10:15:19.986]      · audio in: 751 frames / 15.0s audio / longest gap 0.13s / level -76…-19 dBFS
+[10:15:28.084] 🤖 BOT  : इस program की fee fifty-nine thousand rupees है। पर आप twelve months के लिए no-interest EMI भी ले सकते हैं, जो लगभग four thousand nine hundred rupees per month से शुरू होती है। ठीक है ना?
+[10:15:28.253] 🔇 AUDIO: bot stopped after 10.44s (turn 7)
+[10:15:28.253]      · turn end 11302.3ms (turn 7)
+[10:15:30.186]      · vad open (turn 8)
+[10:15:30.532]      · vad close 0.3s (turn 8)
+[10:15:30.560]      · STT ttfb 228.6ms (turn 8)
+[10:15:30.686]      · decider WAIT (forced: acoustic_short) p_end=0.0 in 63ms (lang hi, pause 0.24s) → hold
+[10:15:31.202]      · decider SHORT p_end=0.41 in 108ms (lang hi, pause 0.76s) → close
+[10:15:31.204] 👤 USER : हम्म
+[10:15:31.289]      · LLM ttfb 61.8ms (turn 8)
+[10:15:31.623]      · vad open (turn 9)
+[10:15:31.733]      · TTS ttfb 30.8ms (turn 9)
+[10:15:32.410]      · vad close 0.8s (turn 9)
+[10:15:32.435]      · STT ttfb 226.0ms (turn 9)
+[10:15:32.708]      · vad open (turn 10)
+[10:15:33.230]      · vad close 0.5s (turn 10)
+[10:15:33.259]      · STT ttfb 229.8ms (turn 10)
+[10:15:33.385]      · decider WAIT p_end=0.0 in 62ms (lang hi, pause 0.24s) → hold
+[10:15:33.416]      · vad open (turn 11)
+[10:15:35.005]      · audio in: 751 frames / 15.0s audio / longest gap 0.11s / level -76…-19 dBFS
+[10:15:39.719]      · vad close 6.3s (turn 11)
+[10:15:39.719]      · STT ttfb 219.7ms (turn 11)
+[10:15:39.872]      · caller spoke again 8667ms after a turn that got no reply — picking up where it left off
+[10:15:39.880]      · reply notes: E1
+[10:15:40.002]      · decider RESPOND (forced: timeout) p_end=0.07 in 251ms (lang hi, pause 0.23s) → reply already running
+[10:15:40.003] 👤 USER : ठीक है और आप शॉप की गैरेंटी वगैरह कुछ मिल सकती है क्या क्योंकि कई जगह पे तो सिर्फ मैंने देखा है कि सिर्फ पैसे ही लेते हैं और कुछ
+[10:15:40.008]      · LLM ttfb 124.1ms (turn 11)
+[10:15:40.509]      · vad open (turn 12)
+[10:15:40.645]      · TTS ttfb 284.3ms (turn 12)
+[10:15:40.663] 🔊 AUDIO: bot speaking (turn 12)
+[10:15:40.802] 🔇 AUDIO: bot stopped after 0.14s (turn 12)
+[10:15:40.824] 🤖 BOT  : देखो—
+[10:15:40.828]      · cut off after “देखो—”; missed 10 words
+[10:15:41.540]      · vad close 1.0s (turn 12)
+[10:15:41.552]      · STT ttfb 212.1ms (turn 12)
+[10:15:41.641]      · decider RESPOND p_end=0.56 in 73ms (lang hi, pause 0.23s) → close (before the floor)
+[10:15:41.645] 👤 USER : वैसा रहता नहीं है
+[10:15:41.648]      · reply notes: E2
+[10:15:41.721]      · LLM ttfb 59.5ms (turn 12)
+[10:15:42.151] 🔊 AUDIO: bot speaking (turn 12)
+[10:15:42.151]      · voice→voice 811.3ms (turn 12)
+[10:15:50.026]      · audio in: 751 frames / 15.0s audio / longest gap 0.21s / level -75…-22 dBFS
+[10:15:54.575] 🤖 BOT  : मैं समझ रहा हूँ। हम job guarantee तो नहीं देते, पर career support के लिए live projects, resume review और mock interviews जैसी चीज़ें provide करते हैं। इससे आपको hiring partners तक पहुँचने में बहुत help मिलेगी।
+[10:15:55.138] 🔇 AUDIO: bot stopped after 12.99s (turn 12)
+[10:15:55.138]      · turn end 13798.3ms (turn 12)
+[10:15:57.915]      · vad open (turn 13)
+[10:15:58.813]      · vad close 0.9s (turn 13)
+[10:15:58.823]      · STT ttfb 211.0ms (turn 13)
+[10:15:58.919]      · decider SHORT p_end=0.36 in 103ms (lang hi, pause 0.20s) → close (before the floor)
+[10:15:58.921] 👤 USER : अच्छा
+[10:15:58.981] 🧠 INTENT  : Objection detected — Type: Job guarantee | Handling: Career support: projects, resume review, mock interviews
+[10:15:59.040]      · LLM ttfb 107.2ms (turn 13)
+[10:15:59.131] 📚 KB      : Knowledge base lookup — Query: placement / job guarantee policy | Match: No job guarantee · career support offered | Source: program_faq.pdf
+[10:15:59.575]      · TTS ttfb 92.0ms (turn 13)
+[10:15:59.615] 🔊 AUDIO: bot speaking (turn 13)
+[10:15:59.615]      · voice→voice 1003.0ms (turn 13)
+[10:16:01.861] 🤖 BOT  : क्या आप एक free counsellor call लेना चाहेंगे?
+[10:16:02.616] 🔇 AUDIO: bot stopped after 3.0s (turn 13)
+[10:16:02.616]      · turn end 4003.9ms (turn 13)
+[10:16:05.029]      · audio in: 750 frames / 15.0s audio / longest gap 0.13s / level -71…-27 dBFS
+[10:16:05.536]      · vad open (turn 14)
+[10:16:05.745]      · vad close 0.2s (turn 14)
+[10:16:05.785]      · STT ttfb 240.2ms (turn 14)
+[10:16:05.898]      · decider WAIT (forced: acoustic_short) p_end=0.0 in 61ms (lang hi, pause 0.27s) → hold
+[10:16:06.060]      · vad open (turn 15)
+[10:16:08.947]      · vad close 2.9s (turn 15)
+[10:16:09.010]      · STT ttfb 263.6ms (turn 15)
+[10:16:09.076]      · decider RESPOND p_end=0.51 in 56ms (lang hi, pause 0.27s) → close (before the floor)
+[10:16:09.079] 👤 USER : हाँ मुझे सोचना पड़ेगा अभी तो डिसाइड नहीं कर सकता मैं इसे
+[10:16:09.139] 🧠 INTENT  : Objection detected — Type: Needs time to decide | Handling: Offer free counsellor call
+[10:16:09.151]      · LLM ttfb 61.5ms (turn 15)
+[10:16:09.592]      · TTS ttfb 93.6ms (turn 15)
+[10:16:09.617] 🔊 AUDIO: bot speaking (turn 15)
+[10:16:09.617]      · voice→voice 871.1ms (turn 15)
+[10:16:20.048]      · audio in: 751 frames / 15.0s audio / longest gap 0.14s / level -78…-16 dBFS
+[10:16:22.196] 🤖 BOT  : कोई बात नहीं, आप आराम से सोच लीजिए। अगर आप चाहें तो कल शाम seven pm पर एक free fifteen-minute counsellor call schedule कर सकते हैं, जिससे आपको सारी details मिल जाएँगी। क्या कल seven pm का time ठीक रहेगा?
+[10:16:22.776] 🔇 AUDIO: bot stopped after 13.16s (turn 15)
+[10:16:22.776]      · turn end 14030.8ms (turn 15)
+[10:16:24.995]      · vad open (turn 16)
+[10:16:25.179]      · vad close 0.2s (turn 16)
+[10:16:25.212]      · STT ttfb 233.0ms (turn 16)
+[10:16:25.632]      · decider WAIT (forced: filler) p_end=0.0 in 55ms (lang hi, pause 0.25s) → hold
+[10:16:25.823]      · decider HMM p_end=0.01 in 85ms (lang hi, pause 0.76s) → hold (no continuer now)
+[10:16:25.915]      · vad open (turn 17)
+[10:16:27.549]      · vad close 1.6s (turn 17)
+[10:16:27.654]      · STT ttfb 306.5ms (turn 17)
+[10:16:27.820]      · vad open (turn 18)
+[10:16:30.188]      · STT ttfb 288.8ms (turn 18)
+[10:16:30.307]      · vad close 2.5s (turn 18)
+[10:16:30.768]      · decider WAIT p_end=0.71 in 98ms (lang hi, pause 0.20s) → hold
+[10:16:31.128]      · decider RESPOND p_end=0.84 in 89ms (lang hi, pause 0.92s) → close
+[10:16:31.130] 👤 USER : हम्म सात बजे के बाद का रखिए ताकि मैं घर पहुँच जाऊँ ऑफिस से
+[10:16:31.190] 🔌 API     : Calendar API · getSlots — Counsellor: Free 15-min call | Requested: After 7 PM tomorrow | Slot: Tomorrow · 8:00 PM available
+[10:16:31.246]      · LLM ttfb 85.1ms (turn 18)
+[10:16:31.595]      · two questions: “क्या सात बजकर तीस मिनट (seven thirty) आपके लिए ठीक रहेगा?” — asked for one question
+[10:16:31.746]      · dead air 612ms after the caller — acknowledged
+[10:16:31.746] 🤖 BOT  : हम्म (bridge, queued)
+[10:16:31.760]      · reply notes: regen
+[10:16:31.873]      · TTS ttfb 90.3ms (turn 18)
+[10:16:31.905] 🔊 AUDIO: bot speaking (turn 18)
+[10:16:32.186]      · voice→voice 2288.5ms (turn 18) · waited 1021.3ms (caller_continued)
+[10:16:33.050] 🔇 AUDIO: bot stopped after 1.15s (turn 18)
+[10:16:33.050]      · turn end 3152.5ms (turn 18)
+[10:16:33.050] 🔊 AUDIO: bot speaking (turn 18)
+[10:16:35.067]      · audio in: 751 frames / 15.0s audio / longest gap 0.42s / level -76…-17 dBFS
+[10:16:35.200] 🤖 BOT  : समझ गया। तो फिर कल रात eight pm का time fix कर दूँ?
+[10:16:36.290] 🔇 AUDIO: bot stopped after 3.24s (turn 18)
+[10:16:37.892]      · vad open (turn 19)
+[10:16:38.765]      · vad close 0.9s (turn 19)
+[10:16:38.803]      · STT ttfb 238.8ms (turn 19)
+[10:16:38.920]      · decider RESPOND p_end=0.63 in 73ms (lang hi, pause 0.28s) → close (before the floor)
+[10:16:38.922] 👤 USER : हाँ चलेगा
+[10:16:38.982] 🔌 API     : Calendar API · bookSlot — Slot: Tomorrow · 8:00 PM | Type: Counsellor call
+[10:16:39.013]      · LLM ttfb 77.3ms (turn 19)
+[10:16:39.537]      · TTS ttfb 150.1ms (turn 19)
+[10:16:39.598] 🔊 AUDIO: bot speaking (turn 19)
+[10:16:39.598]      · voice→voice 1034.8ms (turn 19)
+[10:16:44.974] 💬 WHATSAPP: WhatsApp · template sent — Template: counsellor_call_details | To: Lead number | Content: Time, program brochure
+[10:16:46.174] 💬 WHATSAPP: WhatsApp · delivered — Status: Delivered
+[10:16:48.917] 📊 ANALYSIS: Call analysis — Outcome: Counsellor call booked | Lead status: Warm | Objections: Time, job guarantee, decision time
+[10:16:48.917] 📞 CALL    : Call ended — Result: Completed by agent
+[10:16:48.943] 🤖 BOT  : ठीक है, कल रात eight pm पर counsellor आपको call करेंगे। मैंने अभी आपको WhatsApp पे details भेज दी हैं, कल बात करते हैं। थैंक यू।
+[10:16:49.298] 🔇 AUDIO: bot stopped after 9.70s (turn 19)
+[10:16:49.299]      · turn end 10735.0ms (turn 19)
+[10:16:50.180]      · audio in: 625 frames / 12.5s audio / longest gap 0.12s / level -73…-22 dBFS
+#------------------------------------------------------------
+# call ended

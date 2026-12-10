@@ -1,7 +1,14 @@
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
+import { Space_Grotesk, Work_Sans } from 'next/font/google';
+
+// Exposed as CSS variables only (used by the OmniVoice page); other pages keep their own fonts.
+const workSans = Work_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-sans', display: 'swap' });
+const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-heading', display: 'swap' });
+
+import GoogleAnalytics from '@/components/common/GoogleAnalytics';
 import Header from '@/components/common/Header';
+import PublicChrome from '@/components/common/PublicChrome';
 import Footer from '@/components/common/Footer';
 import OrganizationSchema from '@/components/seo/OrganizationSchema';
 import WebSiteSchema from '@/components/seo/WebSiteSchema';
@@ -91,26 +98,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${workSans.variable} ${spaceGrotesk.variable}`}>
       <body>
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-8N79TT4KE8"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', 'G-8N79TT4KE8');
-          `}
-        </Script>
+        <GoogleAnalytics />
         <OrganizationSchema />
         <WebSiteSchema />
-        <Header />
+        <PublicChrome><Header /></PublicChrome>
         {children}
-        <Footer />
+        <PublicChrome><Footer /></PublicChrome>
         <script
           dangerouslySetInnerHTML={{
             __html: `

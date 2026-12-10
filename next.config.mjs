@@ -5,12 +5,51 @@ const nextConfig = {
   compress: true, // Enable gzip compression
   poweredByHeader: false, // Remove X-Powered-By header for security
   reactStrictMode: true, // Enable React strict mode
-  swcMinify: true, // Use SWC minifier for better performance
   typescript: {
     ignoreBuildErrors: false, // Enable type checking for better code quality
   },
   eslint: {
     ignoreDuringBuilds: false, // Enable linting for better code quality
+  },
+  async headers() {
+    const isDev = process.env.NODE_ENV !== 'production';
+    const ga = 'https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com';
+    const csp = [
+      "default-src 'self'",
+      `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''} https://*.googletagmanager.com`,
+      "style-src 'self' 'unsafe-inline'",
+      `img-src 'self' data: blob: ${ga}`,
+      "font-src 'self' data:",
+      "media-src 'self'",
+      `connect-src 'self' ${ga}${isDev ? ' ws: wss:' : ''}`,
+      "frame-src 'none'",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self'",
+      "frame-ancestors 'self'",
+    ].join('; ');
+    const secure = [
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
+      { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+    ];
+    return [
+      // OmniVoice landing page, its assets and API: strict headers. GA4 is the only third party.
+      { source: '/omnivoice', headers: [...secure, { key: 'Content-Security-Policy', value: csp }] },
+      { source: '/omnivoice/:path*', headers: secure },
+      { source: '/api/omnivoice/:path*', headers: [...secure, { key: 'Cache-Control', value: 'no-store' }] },
+      // demo recordings and logs: long cache (rename a file if its content changes)
+      {
+        source: '/omnivoice/:dir(recordings|logs)/:file*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=86400' }],
+      },
+    ];
+  },
+  // the beta email attaches the deck from public/, so ship it with the API function
+  outputFileTracingIncludes: {
+    '/api/omnivoice/apply': ['./public/omnivoice/deck/**'],
   },
   images: {
     remotePatterns: [

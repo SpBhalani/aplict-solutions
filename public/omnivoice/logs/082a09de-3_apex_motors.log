@@ -1,0 +1,105 @@
+# call call_01M9FNNCYJ5R5HRRMGK67J2RV6  2026-12-10T09:48:30
+#------------------------------------------------------------
+[09:48:30.292] 📞 CALL    : Inbound call connected — Line: Apex Motors sales (+91 ••••• ••327) | Agent: Sales voice agent | Language: Hindi + English
+[09:48:30.574]      · TTS ttfb 107.1ms (turn 1)
+[09:48:30.592] 🔊 AUDIO: bot speaking (turn 1)
+[09:48:35.025] 🤖 BOT  : नमस्ते, Apex Motors में आपका स्वागत है. मैं आपकी क्या मदद कर सकती हूँ?
+[09:48:35.431] 🔇 AUDIO: bot stopped after 4.84s (turn 1)
+[09:48:37.339]      · vad open (turn 2)
+[09:48:40.310]      · vad close 3.0s (turn 2)
+[09:48:40.385]      · STT ttfb 275.5ms (turn 2)
+[09:48:40.543]      · decider WAIT p_end=0.0 in 85ms (lang hi, pause 0.29s) → hold
+[09:48:40.717]      · vad open (turn 3)
+[09:48:41.822]      · vad close 1.1s (turn 3)
+[09:48:41.853]      · STT ttfb 231.3ms (turn 3)
+[09:48:42.560]      · decider RESPOND p_end=0.76 in 96ms (lang hi, pause 0.84s) → close
+[09:48:42.563] 👤 USER : एक्चुअली मेरे को एक अपने बिज़नेस के लिए छोटा ट्रक चाहिए था
+[09:48:42.623] 🧠 INTENT  : Intent detected — Intent: vehicle_enquiry | Category: Small commercial truck
+[09:48:42.653]      · LLM ttfb 62.0ms (turn 3)
+[09:48:42.898]      · TTS ttfb 127.7ms (turn 3)
+[09:48:42.918]      · two questions: “आप किस तरह का सामान carry करेंगे और लगभग कितना tonnage चाहिए…” — asked for one question
+[09:48:42.927] 🔊 AUDIO: bot speaking (turn 3)
+[09:48:42.927]      · voice→voice 1305.8ms (turn 3) · waited 938.0ms (caller_continued)
+[09:48:43.042]      · reply notes: regen
+[09:48:43.125]      · repeat caught: “समझ गई.” — asked for a fresh reply
+[09:48:43.204]      · repeat caught: “आप अपने business के लिए vehicle देख रहे हैं.” — asked for a fresh reply
+[09:48:43.438]      · two questions: “आप क्या सामान carry करेंगे और लगभग कितना tonnage चाहिए?” — kept the first question
+[09:48:45.397]      · audio in: 762 frames / 15.2s audio / longest gap 0.12s / level silence…-19 dBFS
+[09:48:45.912] 🤖 BOT  : समझ गई. आप अपने business के लिए vehicle देख रहे हैं.
+[09:48:46.395] 🔇 AUDIO: bot stopped after 3.47s (turn 3)
+[09:48:46.395]      · turn end 4773.9ms (turn 3)
+[09:48:46.395] 🔊 AUDIO: bot speaking (turn 3)
+[09:48:49.624] 🤖 BOT  : आप क्या सामान carry करेंगे और लगभग कितना tonnage चाहिए?
+[09:48:50.674] 🔇 AUDIO: bot stopped after 4.28s (turn 3)
+[09:48:52.491]      · vad open (turn 4)
+[09:48:58.827]      · vad close 6.3s (turn 4)
+[09:48:58.862]      · STT ttfb 235.8ms (turn 4)
+[09:48:58.934]      · decider RESPOND p_end=0.5 in 52ms (lang hi, pause 0.25s) → close (before the floor)
+[09:48:58.937] 👤 USER : ज़्यादातर सब्ज़ी फल वग़ैरह लाने ले जाने के लिए यूज़ होता है तो एक से डेढ़ टन तक चलेगा
+[09:48:58.997] 🗂️ CRM     : CRM · lead captured — Use case: Vegetables & fruit transport | Payload: 1–1.5 tonne | Source: Inbound call
+[09:48:59.024]      · LLM ttfb 72.1ms (turn 4)
+[09:48:59.147] 📚 KB      : Knowledge base lookup — Query: small truck · 1–1.5 t payload | Match: Apex Mini 2.5T | Price: ₹7.20 lakh ex-showroom (starting) | Source: apex_models.xlsx
+[09:48:59.501]      · TTS ttfb 140.7ms (turn 4)
+[09:48:59.527] 🔊 AUDIO: bot speaking (turn 4)
+[09:48:59.527]      · voice→voice 900.5ms (turn 4)
+[09:49:00.404]      · audio in: 750 frames / 15.0s audio / longest gap 0.04s / level -57…-21 dBFS
+[09:49:10.180] 🤖 BOT  : सब्ज़ी और फल के लिए Apex Mini 2.5T सबसे best है. इसकी price seven lakh twenty thousand rupees ex-showroom से start होती है. क्या आप इस week test drive लेना चाहेंगे?
+[09:49:10.759] 🔇 AUDIO: bot stopped after 11.23s (turn 4)
+[09:49:10.759]      · turn end 12132.8ms (turn 4)
+[09:49:13.593]      · vad open (turn 5)
+[09:49:15.422]      · audio in: 751 frames / 15.0s audio / longest gap 0.15s / level -57…-18 dBFS
+[09:49:18.296]      · vad close 4.7s (turn 5)
+[09:49:18.387]      · STT ttfb 292.6ms (turn 5)
+[09:49:18.504]      · decider RESPOND p_end=0.47 in 93ms (lang hi, pause 0.32s) → reply already running
+[09:49:18.505] 👤 USER : इसके अलावा कुछ और डिटेल्स ले सकते हैं आप टेस्ट ड्राइव तो मैं ज़रूर लूँगा
+[09:49:18.547]      · LLM ttfb 82.4ms (turn 5)
+[09:49:18.565] 🔌 API     : Test-drive API · getSlots — Model: Apex Mini 2.5T | This week: Saturday morning available
+[09:49:18.924]      · TTS ttfb 101.4ms (turn 5)
+[09:49:18.955] 🔊 AUDIO: bot speaking (turn 5)
+[09:49:18.956]      · voice→voice 861.6ms (turn 5)
+[09:49:24.491] 🤖 BOT  : ये मैं sales team से confirm करके WhatsApp पर भेज दूँगी. क्या आप Saturday morning का slot लेना चाहेंगे?
+[09:49:25.156] 🔇 AUDIO: bot stopped after 6.2s (turn 5)
+[09:49:25.157]      · turn end 7062.9ms (turn 5)
+[09:49:28.042]      · vad open (turn 6)
+[09:49:29.064]      · vad close 1.0s (turn 6)
+[09:49:29.090]      · STT ttfb 226.3ms (turn 6)
+[09:49:29.171]      · decider RESPOND p_end=0.59 in 77ms (lang hi, pause 0.23s) → close (before the floor)
+[09:49:29.177] 👤 USER : हाँ चलेगा
+[09:49:29.237] 🔌 API     : Test-drive API · holdSlot — Slot: Saturday · 11:00 AM
+[09:49:29.276]      · LLM ttfb 71.8ms (turn 6)
+[09:49:29.571]      · TTS ttfb 97.6ms (turn 6)
+[09:49:29.601] 🔊 AUDIO: bot speaking (turn 6)
+[09:49:29.601]      · voice→voice 737.9ms (turn 6)
+[09:49:30.440]      · audio in: 751 frames / 15.0s audio / longest gap 0.16s / level -56…-23 dBFS
+[09:49:33.863] 🤖 BOT  : ठीक है, Saturday eleven am का slot confirm है. आपका नाम क्या है?
+[09:49:34.278] 🔇 AUDIO: bot stopped after 4.68s (turn 6)
+[09:49:34.278]      · turn end 5414.7ms (turn 6)
+[09:49:35.674]      · vad open (turn 7)
+[09:49:36.164]      · vad close 0.5s (turn 7)
+[09:49:36.191]      · STT ttfb 227.0ms (turn 7)
+[09:49:36.397]      · decider WAIT (forced: acoustic_short) p_end=0.06 in 61ms (lang hi, pause 0.23s) → hold
+[09:49:36.799]      · decider RESPOND p_end=0.63 in 96ms (lang hi, pause 0.73s) → close
+[09:49:36.800] 👤 USER : सुनील
+[09:49:36.860] 🗂️ CRM     : CRM · lead updated — Name: Sunil | Test drive: Saturday 11:00 AM · Apex Mini 2.5T
+[09:49:36.885]      · LLM ttfb 66.0ms (turn 7)
+[09:49:37.008]      · repeat caught: “सुनील जी, Saturday eleven am का slot confirm है.” — asked for a fresh reply
+[09:49:37.207]      · reply notes: regen
+[09:49:37.359]      · repeat caught: “सुनील जी, Saturday eleven am का slot confirm है.” — asked for a fresh reply
+[09:49:37.461]      · dead air 660ms after the caller — the reply came, no acknowledgement
+[09:49:37.630]      · TTS ttfb 95.0ms (turn 7)
+[09:49:37.636] 🔊 AUDIO: bot speaking (turn 7)
+[09:49:37.636]      · voice→voice 1672.1ms (turn 7) · waited 834.0ms (caller_hesitated)
+[09:49:37.813]      · said once: dropped “टीम आपको address और brochure WhatsApp पर भेज देगी.” — already said this turn
+[09:49:42.632] 💬 WHATSAPP: WhatsApp · template sent — Template: showroom_address_brochure | To: Caller number | Content: Address, Apex Mini 2.5T brochure
+[09:49:43.732] 💬 WHATSAPP: WhatsApp · delivered — Status: Delivered
+[09:49:43.995] 🤖 BOT  : टीम आपको address और brochure WhatsApp पर भेज देगी. थैंक यू, हैव अ नाइस डे.
+[09:49:44.237] 🔇 AUDIO: bot stopped after 6.60s (turn 7)
+[09:49:44.237]      · turn end 8273.4ms (turn 7)
+[09:49:44.238] 🔊 AUDIO: bot speaking (turn 7)
+[09:49:45.079] 🤖 BOT  : सुनील जी, ठीक है.
+[09:49:45.091] 📊 ANALYSIS: Call analysis — Outcome: Test drive booked | Lead quality: Hot | Next step: Sales team follow-up
+[09:49:45.091] 📞 CALL    : Call ended — Result: Completed
+[09:49:45.557] 🔇 AUDIO: bot stopped after 1.32s (turn 7)
+[09:49:46.241]      · audio in: 707 frames / 14.1s audio / longest gap 0.13s / level -58…-18 dBFS
+#------------------------------------------------------------
+# call ended

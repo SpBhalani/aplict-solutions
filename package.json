@@ -44,14 +44,15 @@
     "lint:fix": "next lint --fix",
     "format": "prettier --write \"src/**/*.{ts,tsx,css,md,json}\"",
     "serve": "next start",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "test:omnivoice": "node --experimental-strip-types --no-warnings --test src/app/omnivoice/demo/sync.test.mjs"
   },
   "dependencies": {
     "@dhiwise/component-tagger": "^1.0.14",
     "@heroicons/react": "^2.2.0",
     "@tailwindcss/forms": "^0.5.10",
     "@tailwindcss/typography": "^0.5.16",
-    "next": "15.1.11",
+    "next": "15.5.29",
     "react": "19.0.3",
     "react-dom": "19.0.3",
     "recharts": "^2.15.2",
@@ -67,7 +68,7 @@
     "@typescript-eslint/parser": "^8.29.0",
     "autoprefixer": "10.4.2",
     "eslint": "^9",
-    "eslint-config-next": "^15.2.4",
+    "eslint-config-next": "15.5.29",
     "eslint-config-prettier": "^10.1.1",
     "eslint-plugin-prettier": "^5.2.6",
     "postcss": "8.4.8",

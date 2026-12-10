@@ -1,0 +1,111 @@
+# call call_01M9FQC3S4QA57THBZ1EN5HS1C  2026-12-10T10:18:23
+#------------------------------------------------------------
+[10:18:23.272] 📞 CALL    : Outbound call placed — Campaign: Abandoned cart recovery | Customer: Amit | Agent: Retention voice agent
+[10:18:23.725]      · TTS ttfb 126.7ms (turn 1)
+[10:18:23.772] 🔌 API     : Store API · cart lookup — Customer: Amit | Cart: 1 × running shoes | Status: Abandoned at checkout
+[10:18:23.772] 🔊 AUDIO: bot speaking (turn 1)
+[10:18:26.335] 🤖 BOT  : नमस्ते, क्या मैं Amit जी से बात कर रही हूँ?
+[10:18:26.843] 🔇 AUDIO: bot stopped after 3.07s (turn 1)
+[10:18:28.271]      · vad open (turn 2)
+[10:18:28.752]      · vad close 0.5s (turn 2)
+[10:18:28.795]      · STT ttfb 243.1ms (turn 2)
+[10:18:28.904]      · decider WAIT (forced: acoustic_short) p_end=0.05 in 71ms (lang hi, pause 0.25s) → hold
+[10:18:29.395]      · decider RESPOND p_end=0.65 in 88ms (lang hi, pause 0.75s) → close
+[10:18:29.396] 👤 USER : हाँ बोलिए
+[10:18:29.456] 🧠 INTENT  : Call state — Reached: Yes · identity confirmed
+[10:18:29.463]      · LLM ttfb 54.4ms (turn 2)
+[10:18:29.880]      · TTS ttfb 95.5ms (turn 2)
+[10:18:29.887] 🔊 AUDIO: bot speaking (turn 2)
+[10:18:29.887]      · voice→voice 1335.2ms (turn 2) · waited 842.4ms (caller_hesitated)
+[10:18:37.293] 🤖 BOT  : मैं StrideMart से Ankita बोल रही हूँ। आपके cart में एक pair of running shoes है, क्या उसे order करने में कोई problem आ रही है?
+[10:18:37.763] 🔇 AUDIO: bot stopped after 7.88s (turn 2)
+[10:18:37.763]      · turn end 9211.3ms (turn 2)
+[10:18:38.518]      · audio in: 770 frames / 15.4s audio / longest gap 0.12s / level silence…-18 dBFS
+[10:18:39.692]      · vad open (turn 3)
+[10:18:46.150]      · vad close 6.5s (turn 3)
+[10:18:46.305]      · STT ttfb 355.8ms (turn 3)
+[10:18:46.405]      · decider RESPOND p_end=0.6 in 73ms (lang hi, pause 0.38s) → reply already running
+[10:18:46.409] 👤 USER : हाँ मैंने कार्ड में ऐड किए थे लेकिन डिलेवरी चार्ज और सी ओ डी चार्ज दोनों काफ़ी ज़्यादा लग रहे थे मेरे को
+[10:18:46.465]      · LLM ttfb 68.6ms (turn 3)
+[10:18:46.469] 🧠 INTENT  : Objection detected — Type: Delivery + COD charges too high
+[10:18:46.619] 📚 KB      : Knowledge base lookup — Query: offers · UPI payment | Match: UPI today: COD and delivery charges waived | Source: offers_today.xlsx
+[10:18:46.864]      · TTS ttfb 99.5ms (turn 3)
+[10:18:46.890] 🔊 AUDIO: bot speaking (turn 3)
+[10:18:46.890]      · voice→voice 941.9ms (turn 3)
+[10:18:53.525]      · audio in: 750 frames / 15.0s audio / longest gap 0.12s / level -75…-20 dBFS
+[10:18:55.874] 🤖 BOT  : कोई बात नहीं। अगर आप आज UPI से payment करते हैं, तो COD charge और delivery charge दोनों remove हो जाएंगे। क्या मैं आपको payment link भेज दूँ?
+[10:18:56.206] 🔇 AUDIO: bot stopped after 9.32s (turn 3)
+[10:18:56.207]      · turn end 10258.8ms (turn 3)
+[10:19:00.689]      · vad open (turn 4)
+[10:19:02.869]      · vad close 2.2s (turn 4)
+[10:19:02.957]      · STT ttfb 288.3ms (turn 4)
+[10:19:03.672]      · decider WAIT (forced: acoustic) p_end=0.04 in 87ms (lang hi, pause 0.30s) → hold
+[10:19:03.891]      · decider RESPOND p_end=0.77 in 115ms (lang hi, pause 1.10s) → close
+[10:19:03.896] 👤 USER : ठीक है लिंक भेज दो देखता हूँ मैं फिर
+[10:19:03.907]      · caller may not have finished (“ठीक है लिंक भेज दो देखता हूँ मैं फिर”, trailing फिर)
+[10:19:03.908]      · reply notes: E4
+[10:19:03.956] 🔌 API     : Payment API · createLink — Cart: 1 × running shoes | Charges: COD + delivery waived (UPI) | Expires: Today midnight
+[10:19:04.260]      · LLM ttfb 331.7ms (turn 4)
+[10:19:04.638]      · TTS ttfb 97.7ms (turn 4)
+[10:19:04.653] 🔊 AUDIO: bot speaking (turn 4)
+[10:19:04.653]      · voice→voice 1985.0ms (turn 4) · waited 1222.4ms (caller_hesitated)
+[10:19:11.112] 💬 WHATSAPP: WhatsApp · payment link sent — Template: cart_payment_link | To: Customer number
+[10:19:11.142]      · audio in: 751 frames / 15.0s audio / longest gap 0.04s / level -75…-16 dBFS
+[10:19:11.764] 🤖 BOT  : ठीक है, मैं WhatsApp पर payment link भेज देती हूँ। क्या आपको link मिल गया?
+[10:19:12.248] 🔇 AUDIO: bot stopped after 7.59s (turn 4)
+[10:19:12.248]      · turn end 9579.8ms (turn 4)
+[10:19:12.312] 💬 WHATSAPP: WhatsApp · delivered — Status: Delivered
+[10:19:15.445]      · vad open (turn 5)
+[10:19:16.686]      · vad close 1.2s (turn 5)
+[10:19:16.737]      · STT ttfb 250.9ms (turn 5)
+[10:19:16.834]      · on hold: the caller asked the agent to wait
+[10:19:16.834]      · decider HOLD p_end=0.0 in 74ms (lang hi, pause 0.27s) → close: three words, then hold the line (before the floor)
+[10:19:16.839] 👤 USER : मैं एक मिनट देख लेता हूँ
+[10:19:16.924]      · LLM ttfb 65.6ms (turn 5)
+[10:19:17.094]      · TTS ttfb 94.2ms (turn 5)
+[10:19:17.130] 🔊 AUDIO: bot speaking (turn 5)
+[10:19:17.130]      · voice→voice 644.1ms (turn 5)
+[10:19:17.772] 🤖 BOT  : जी, बिल्कुल।
+[10:19:18.447] 🔇 AUDIO: bot stopped after 1.32s (turn 5)
+[10:19:18.448]      · turn end 1962.2ms (turn 5)
+[10:19:21.984]      · vad open (turn 6)
+[10:19:22.988]      · vad close 1.0s (turn 6)
+[10:19:23.017]      · STT ttfb 229.5ms (turn 6)
+[10:19:23.223]      · back from hold after 6.4s
+[10:19:23.224]      · decider RESPOND p_end=0.45 in 77ms (lang hi, pause 0.24s) → close: back from the hold, resume
+[10:19:23.227] 👤 USER : हाँ आ गया
+[10:19:23.287] 💬 WHATSAPP: Customer confirmed link received — Status: Link received
+[10:19:23.313]      · LLM ttfb 66.9ms (turn 6)
+[10:19:23.385]      · repeat caught: “जी, क्या आपको link मिल गया?” — asked for a fresh reply
+[10:19:23.393]      · reply notes: regen
+[10:19:23.437] 🔌 API     : Payment API · link opened — Status: Opened · payment pending
+[10:19:23.539]      · opener “बहुत अच्छा” → “अच्छा”
+[10:19:23.764]      · TTS ttfb 96.7ms (turn 6)
+[10:19:23.770] 🔊 AUDIO: bot speaking (turn 6)
+[10:19:23.770]      · voice→voice 983.0ms (turn 6)
+[10:19:26.145]      · audio in: 750 frames / 15.0s audio / longest gap 0.04s / level -75…-21 dBFS
+[10:19:30.616] 🤖 BOT  : अच्छा। बस याद रखिएगा कि यह offer आज midnight तक ही valid है। क्या मैं आपकी कोई और help कर सकती हूँ?
+[10:19:30.847] 🔇 AUDIO: bot stopped after 7.08s (turn 6)
+[10:19:30.848]      · turn end 8060.7ms (turn 6)
+[10:19:33.153]      · vad open (turn 7)
+[10:19:33.803]      · vad close 0.7s (turn 7)
+[10:19:33.832]      · STT ttfb 229.6ms (turn 7)
+[10:19:33.957]      · decider WAIT (forced: acoustic_short) p_end=0.04 in 67ms (lang hi, pause 0.23s) → hold
+[10:19:34.192]      · vad open (turn 8)
+[10:19:34.865]      · vad close 0.7s (turn 8)
+[10:19:34.895]      · STT ttfb 231.5ms (turn 8)
+[10:19:35.064]      · LLM ttfb 30.7ms (turn 8)
+[10:19:35.507]      · decider RESPOND p_end=0.77 in 78ms (lang hi, pause 0.76s) → close
+[10:19:35.508] 👤 USER : नहीं देख लूँगा मैं
+[10:19:35.568] 📊 ANALYSIS: Call analysis — Outcome: Payment link delivered | Objection: Delivery + COD charges | Follow-up: Reminder before midnight if unpaid
+[10:19:35.654]      · opener “ठीक है” dropped
+[10:19:35.849]      · TTS ttfb 108.3ms (turn 8)
+[10:19:35.887] 🔊 AUDIO: bot speaking (turn 8)
+[10:19:35.887]      · voice→voice 1223.7ms (turn 8) · waited 842.5ms (caller_continued)
+[10:19:38.217] 🤖 BOT  : कोई बात नहीं। थैंक यू, हैव अ नाइस डे!
+[10:19:38.527] 📞 CALL    : Call ended — Result: Completed by agent
+[10:19:38.967] 🔇 AUDIO: bot stopped after 3.08s (turn 8)
+[10:19:38.968]      · turn end 4304.0ms (turn 8)
+[10:19:39.637]      · audio in: 653 frames / 13.1s audio / longest gap 0.04s / level -75…-19 dBFS
+#------------------------------------------------------------
+# call ended

@@ -40,7 +40,7 @@ export default function Header() {
       <nav className={`max-w-7xl mx-auto flex items-center justify-between glass shadow-sm rounded-full px-8 py-3 md:py-4 transition-all duration-300 ${isScrolled ? 'shadow-lg' : ''}`}>
         {/* Logo Only */}
         <Link href="/" className="flex items-center group">
-          <div className="relative h-14 md:h-16 w-40 md:w-52 transition-transform duration-300 group-hover:scale-110 overflow-hidden">
+          <div className="relative h-14 md:h-16 w-36 md:w-40 xl:w-52 transition-transform duration-300 group-hover:scale-110 overflow-hidden">
             <Image
               src="/logo.png"
               alt="Aplict Solutions logo"
@@ -54,7 +54,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-10 text-sm font-semibold text-muted-foreground">
+        <div className="hidden lg:flex items-center gap-5 xl:gap-10 text-sm font-semibold text-muted-foreground">
           {navLinks?.map((link) => {
             const isActive = pathname === link?.href;
             return (
@@ -75,17 +75,24 @@ export default function Header() {
         </div>
 
         {/* CTA + Mobile Menu Button */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 sm:gap-3">
+          <Link
+            href="/omnivoice"
+            className="hidden sm:inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-[#1DE289]/60 bg-[#1DE289]/10 px-4 py-2.5 text-sm font-bold text-accent transition-all duration-300 hover:bg-accent hover:text-accent-foreground"
+          >
+            <span className="h-2 w-2 rounded-full bg-current motion-safe:animate-pulse" aria-hidden="true" />
+            OmniVoice AI
+          </Link>
           <Link
             href="/contact-us"
-            className="hidden sm:block bg-primary text-primary-foreground px-6 py-2.5 rounded-full text-sm font-bold hover:opacity-90 transition-all duration-300 shadow-lg shadow-primary/20"
+            className="hidden sm:block whitespace-nowrap bg-primary text-primary-foreground px-6 py-2.5 rounded-full text-sm font-bold hover:opacity-90 transition-all duration-300 shadow-lg shadow-primary/20"
           >
             Get Started
           </Link>
           
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="md:hidden text-2xl text-foreground hover:text-primary transition-colors"
+            className="lg:hidden text-2xl text-foreground hover:text-primary transition-colors"
             aria-label="Toggle menu"
           >
             <Icon name={isMenuOpen ? 'XMarkIcon' : 'Bars3Icon'} size={28} />
@@ -94,9 +101,16 @@ export default function Header() {
       </nav>
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="md:hidden mt-4 max-w-7xl mx-auto">
+        <div className="lg:hidden mt-4 max-w-7xl mx-auto">
           <div className="glass rounded-3xl p-6 shadow-xl">
             <div className="flex flex-col gap-4">
+              <Link
+                href="/omnivoice"
+                onClick={() => setIsMenuOpen(false)}
+                className="rounded-full border border-[#1DE289]/60 bg-[#1DE289]/10 px-6 py-3 text-center text-base font-bold text-accent"
+              >
+                OmniVoice AI Beta
+              </Link>
               {navLinks?.map((link) => {
                 const isActive = pathname === link?.href;
                 return (

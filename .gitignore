@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# OmniVoice raw source files (kept locally, not published)
+omnivoice-raw-logs-and-audio.zip
