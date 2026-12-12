@@ -19,7 +19,7 @@ export default function FinalCta() {
           <button type="button" className="ov-btn ov-btn-primary" onClick={() => { track('omnivoice_apply_click', { place: 'footer' }); scrollToId('apply'); }}>{FINAL.apply}</button>
           <p className="ov-final-links">
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => track('omnivoice_book_click', { place: 'footer' })}>Book a 30-minute call</a>
-            <a href={DECK_PATH} target="_blank" rel="noopener" onClick={() => track('omnivoice_deck_click', { place: 'footer' })}>View the beta deck (PDF)</a>
+            <a href={DECK_PATH} target="_blank" rel="noopener" onClick={() => track('omnivoice_deck_click', { place: 'footer' })}>Download the deck</a>
           </p>
         </Reveal>
       </section>

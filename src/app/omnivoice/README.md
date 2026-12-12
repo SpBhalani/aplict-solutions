@@ -10,7 +10,7 @@ emails the team, then emails the applicant a thank-you with the deck and booking
 Server env:
 - `RESEND_API_KEY`: unset = demo mode in development, error in production.
 - `RESEND_FROM_EMAIL`: must be on a domain verified in Resend, otherwise the applicant email is rejected.
-- Deck: put the PDF at `public/omnivoice/deck/OmniVoice-AI-Beta-Deck.pdf` (name set in `data/config.ts`). The applicant email attaches it, and the site links it from the form's success state and the final section. If the file is missing, the email links `OMNIVOICE_DECK_URL` (https) instead, or promises to send it and the team mail says so.
+- Deck: the file is `public/omnivoice/deck/OmniVoice-AI-Deck-v2.pptx` (name set in `DECK_FILE` in `data/config.ts`). To update it, add the new file under a new name, point `DECK_FILE` at it and delete the old one, so Git, browsers and CDNs never serve a stale copy. The applicant email attaches it, and the site links it from the form's success state and the final section. If the file is missing, the email links `OMNIVOICE_DECK_URL` (https) instead, or promises to send it and the team mail says so.
 - Booking: `BOOKING_URL` in `data/config.ts` (the Calendly 30-minute page). `OMNIVOICE_BOOKING_URL` overrides it in the email.
 - `OMNIVOICE_NOTIFY_EMAIL`: optional, default contact@aplictsolutions.com.
 
@@ -18,6 +18,12 @@ Build-time: `NEXT_PUBLIC_OMNIVOICE_FORM_ENDPOINT` optionally overrides the POST 
 Flags in `data/config.ts`: `SHOW_BETA_FEES`, `SHOW_FIT_CHECK`.
 
 Payload: `{ fullName, countryCode, mobile, email, company, department, level, consent, plan, website (honeypot), utm, pageUrl, timestamp }`.
+
+Form notes:
+- Level has four fixed options (`LEVELS` in `data/application.ts`). Beta Plan is optional and shares state with the plan section, so picking a plan there fills the dropdown and the other way round; "Know More" scrolls to `#plans`.
+- Country codes: `data/countries.ts` lists every calling code (242 entries, India first). It was generated once from public phone-number metadata. Indian numbers must be 10 digits starting 6 to 9; other countries accept 6 to 14 digits.
+- Flags are emoji. Browsers that cannot draw them (Windows) load `public/omnivoice/fonts/TwemojiCountryFlags.woff2` on demand. Font: Twemoji country flags, CC-BY 4.0, (c) Twitter and contributors, packaged by `country-flag-emoji-polyfill` (MIT).
+- Price note: one shared `PRICE_DISCLAIMER` in `data/content.ts`; it is also used in the applicant email.
 The rate limit is per server instance only; add a stronger one if the form is abused.
 
 ## Analytics

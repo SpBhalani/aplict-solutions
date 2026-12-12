@@ -3,7 +3,7 @@ import Landing from './components/Landing';
 import './omnivoice.css';
 
 const title = 'OmniVoice AI Beta Program';
-const description = 'Enterprise voice AI for inbound and outbound calls. Apply for the OmniVoice beta. Open to businesses in India, limited slots.';
+const description = 'Enterprise voice AI for inbound and outbound calls. Join the OmniVoice beta. Open to businesses in India, limited slots.';
 
 export const metadata: Metadata = {
   title,

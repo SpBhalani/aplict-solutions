@@ -53,7 +53,7 @@ export default function Landing() {
       <Plans plan={plan} onSelect={setPlan} />
       <SceneBoundary label="Sign up, discovery call, offer, configure, beta launch."><HowItRuns /></SceneBoundary>
       {SHOW_FIT_CHECK && <FitCheck onSuggest={setPlan} />}
-      <ApplyForm plan={plan} />
+      <ApplyForm plan={plan} onPlanChange={setPlan} />
       <Trust />
       <FinalCta />
       <TimerPill />

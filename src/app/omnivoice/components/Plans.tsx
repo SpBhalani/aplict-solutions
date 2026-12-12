@@ -10,7 +10,7 @@ import { scrollToId } from './scrollToId';
 import { PriceNote } from './ui';
 
 function Connection({ plan }: { plan: PlanId }) {
-  const target = { explore: ['Sheets', 'or docs'], integrate: ['Your system', 'via API'], customise: ['POC', 'custom flow'] }[plan];
+  const target = { explore: ['Spreadsheets', 'or data files'], integrate: ['Your system', 'via API'], customise: ['POC', 'custom flow'] }[plan];
   return (
     <svg key={plan} className="ov-connect" viewBox="0 0 320 120" role="img" aria-label={`OmniVoice connected to ${target.join(' ')}`}>
       <circle cx="52" cy="60" r="34" className="ov-node" />
@@ -46,7 +46,7 @@ export default function Plans({ plan, onSelect }: { plan: PlanId | null; onSelec
             <ul className="ov-ticks">{current.bullets.map((b) => <li key={b}><OvIcon name="tick" size={18} />{b}</li>)}</ul>
             {SHOW_BETA_FEES && <p className="ov-refund">{current.id === 'explore' ? NO_FEE_LINE : REFUND_LINE}</p>}
             <button type="button" className="ov-btn ov-btn-primary" onClick={() => { onSelect(current.id); scrollToId('apply'); }}>
-              Apply with {current.name}
+              Join with {current.name}
             </button>
           </div>
         </div>

@@ -13,6 +13,6 @@ export const MIN_FILL_MS = 3000;
 /** Discovery-call booking page, shown on the site and sent in the applicant email. */
 export const BOOKING_URL = 'https://calendly.com/contact-aplictsolutions/30min';
 
-/** The beta deck: put the PDF at public/omnivoice/deck/OmniVoice-AI-Beta-Deck.pdf. */
-export const DECK_FILE = 'OmniVoice-AI-Beta-Deck.pdf';
+/** The beta deck. To replace it, add the new file under a NEW name in public/omnivoice/deck, point DECK_FILE at it and delete the old one. */
+export const DECK_FILE = 'OmniVoice-AI-Deck-v2.pptx';
 export const DECK_PATH = `/omnivoice/deck/${DECK_FILE}`;

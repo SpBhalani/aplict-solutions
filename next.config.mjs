@@ -40,6 +40,8 @@ const nextConfig = {
       { source: '/omnivoice', headers: [...secure, { key: 'Content-Security-Policy', value: csp }] },
       { source: '/omnivoice/:path*', headers: secure },
       { source: '/api/omnivoice/:path*', headers: [...secure, { key: 'Cache-Control', value: 'no-store' }] },
+      // flag font: fetched only by browsers without native flag emoji
+      { source: '/omnivoice/fonts/:file*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
       // demo recordings and logs: long cache (rename a file if its content changes)
       {
         source: '/omnivoice/:dir(recordings|logs)/:file*',

@@ -8,7 +8,7 @@ import { PRICE_DISCLAIMER } from '@/app/omnivoice/data/content';
 
 /**
  * OmniVoice beta application: 1) notify the team, 2) auto-reply to the applicant with deck and booking link.
- * The deck PDF (public/omnivoice/deck) is attached; if it is missing the email links OMNIVOICE_DECK_URL instead.
+ * The deck file (public/omnivoice/deck, named in data/config.ts) is attached; if it is missing the email links OMNIVOICE_DECK_URL instead.
  * Env: RESEND_API_KEY, RESEND_FROM_EMAIL (verified domain), OMNIVOICE_DECK_URL, OMNIVOICE_BOOKING_URL (overrides the
  * Calendly link), OMNIVOICE_NOTIFY_EMAIL (default contact@aplictsolutions.com).
  */
@@ -141,8 +141,8 @@ export async function POST(request: NextRequest) {
         ${p(`Hi ${esc(a.fullName.split(' ')[0])},`)}
         ${p('We have received your application. Our team will review it and get back to you.')}
         ${attachment
-          ? p('Our beta deck is attached to this email as a PDF.')
-          : deckUrl ? `${p('Here is our beta deck:')}${button(deckUrl, 'View the beta deck', false)}` : p('We will send you our beta deck shortly.')}
+          ? p('Our deck is attached to this email.')
+          : deckUrl ? `${p('Here is our beta deck:')}${button(deckUrl, 'Download the deck', false)}` : p('We will send you our beta deck shortly.')}
         ${p('Pick a time for a short discovery call with us:')}
         ${button(booking, 'Book a 30-minute call')}
         ${p('Regards,<br>Team Aplict Solutions', ';margin:0')}

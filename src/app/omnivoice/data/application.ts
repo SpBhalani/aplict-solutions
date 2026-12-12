@@ -1,18 +1,12 @@
 /** Application form fields and validation, shared by the form and the API route. */
 import { checkBusinessEmail, normaliseEmail } from './emailBlocklist';
+import { DIAL_CODES } from './countries';
 
-export const COUNTRY_CODES = [
-  { code: '+91', label: 'IN +91' }, { code: '+971', label: 'AE +971' }, { code: '+966', label: 'SA +966' },
-  { code: '+974', label: 'QA +974' }, { code: '+65', label: 'SG +65' }, { code: '+44', label: 'UK +44' },
-  { code: '+1', label: 'US/CA +1' }, { code: '+61', label: 'AU +61' },
-];
 export const DEPARTMENTS = [
   'Customer Support', 'Sales', 'Marketing', 'Operations', 'IT / Technology', 'Product', 'Finance', 'Human Resources',
   "Founder's Office / Management", 'Other',
 ];
-export const LEVELS = [
-  'C-level / Founder', 'VP / Director', 'Head of Department', 'Manager', 'Team Lead', 'Associate / Executive', 'Assistant / Intern',
-];
+export const LEVELS = ['C-suite / MD / Founder', 'VP / Directors / HoDs', 'Managers / Team Leads', 'Associates / Interns'];
 export const PLAN_NAMES = ['Explore', 'Integrate', 'Customise', 'Not selected'];
 
 export interface Application {
@@ -33,8 +27,10 @@ export function validateApplication(v: Application): Partial<Record<Field, strin
   const errors: Partial<Record<Field, string>> = {};
   if (!v.fullName.trim()) errors.fullName = 'Please enter your full name.';
   else if (!NAME.test(v.fullName.trim()) || v.fullName.includes('..')) errors.fullName = 'Please use letters only.';
-  if (!COUNTRY_CODES.some((c) => c.code === v.countryCode) || !/^\d{10}$/.test(cleanMobile(v.mobile))) {
-    errors.mobile = 'Please enter a 10-digit mobile number.';
+  const mobile = cleanMobile(v.mobile);
+  if (!DIAL_CODES.has(v.countryCode)) errors.mobile = 'Please choose your country code.';
+  else if (v.countryCode === '+91' ? !/^[6-9]\d{9}$/.test(mobile) : !/^\d{6,14}$/.test(mobile)) {
+    errors.mobile = v.countryCode === '+91' ? 'Please enter a 10-digit Indian mobile number.' : 'Please enter your mobile number, digits only.';
   }
   const email = v.email.length > 120 ? 'format' : checkBusinessEmail(v.email);
   if (email === 'format') errors.email = 'Please enter a valid email address.';

@@ -44,6 +44,8 @@ div.ov-card::after, form.ov-card::after { content: ''; position: absolute; inset
 .ov-btn-primary:hover { box-shadow: 0 8px 32px rgba(101,221,147,.35); }
 .ov-btn-ghost { background: transparent; }
 .ov-btn-small { min-height: 40px; padding: 0 20px; }
+.ov-header .ov-btn-join { font-weight: 700; padding: 0 22px; box-shadow: 0 0 0 3px rgba(101,221,147,.28), 0 6px 22px rgba(101,221,147,.5); }
+.ov-header .ov-btn-join:hover { box-shadow: 0 0 0 4px rgba(101,221,147,.38), 0 10px 30px rgba(101,221,147,.6); }
 .ov-btn[aria-disabled="true"] { opacity: .55; }
 
 /* hero */
@@ -388,7 +390,7 @@ div.ov-card::after, form.ov-card::after { content: ''; position: absolute; inset
 .ov-form label { display: flex; flex-direction: column; gap: 6px; font-size: .9rem; font-weight: 500; min-width: 0; }
 .ov-form input:not([type="checkbox"]), .ov-form select { width: 100%; min-height: 48px; background: var(--deep); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; font-size: 1rem; }
 .ov-field { display: flex; flex-direction: column; gap: 6px; font-size: .9rem; min-width: 0; }
-.ov-phone { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 8px; }
+.ov-phone { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 8px; }
 .ov-form input::placeholder { color: #7f93b3; }
 .ov-form [aria-invalid="true"] { border-color: var(--red) !important; }
 .ov-error { color: var(--red); font-size: .85rem; font-weight: 400; }
@@ -396,6 +398,30 @@ div.ov-card::after, form.ov-card::after { content: ''; position: absolute; inset
 .ov-consent input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--green); }
 .ov-consent p, .ov-consent .ov-error { grid-column: 2; margin: 0; font-size: .85rem; }
 .ov-form-error, .ov-plan-chosen, .ov-form > button { grid-column: 1 / -1; margin: 0; }
+.ov-form > button { height: auto; min-height: 52px; padding: 12px 22px; text-align: center; line-height: 1.3; text-wrap: balance; }
+/* flag font: only fetched on browsers that cannot draw flag emoji (see CountrySelect). Twemoji flags, CC-BY 4.0, (c) Twitter and contributors */
+@font-face { font-family: 'ov-flags'; src: url('/omnivoice/fonts/TwemojiCountryFlags.woff2') format('woff2'); unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E007F; font-display: swap; }
+.ov-flag { font-size: 1.2rem; line-height: 1; }
+.ov-cc.is-polyfill .ov-flag { font-family: 'ov-flags', 'Segoe UI Emoji', sans-serif; }
+.ov-cc { position: relative; min-width: 0; }
+.ov-form .ov-cc-btn { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; min-height: 48px; padding: 0 12px; background: var(--deep); color: var(--text); border: 1px solid var(--line); border-radius: 12px; font-size: 1rem; }
+.ov-cc-btn:hover { border-color: var(--blue); }
+.ov-form .ov-cc-btn[data-invalid] { border-color: var(--red); }
+.ov-cc-btn[aria-expanded="true"] { border-color: var(--green); }
+.ov-cc-dial { font-variant-numeric: tabular-nums; }
+.ov-cc-pop { position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; width: min(340px, calc(100vw - 56px)); background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 48px rgba(0,0,0,.5); padding: 8px; }
+.ov-form .ov-cc-search { min-height: 42px; margin-bottom: 6px; }
+.ov-cc-pop ul { list-style: none; margin: 0; padding: 0; max-height: min(280px, 46svh); overflow-y: auto; overscroll-behavior: contain; }
+.ov-cc-pop li { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 8px; padding: 9px 10px; border-radius: 9px; cursor: pointer; font-size: .95rem; }
+.ov-cc-pop li.is-active { background: rgba(90,162,255,.16); }
+.ov-cc-pop li[aria-selected="true"] { color: var(--green); }
+.ov-cc-name { min-width: 0; overflow-wrap: anywhere; }
+.ov-cc-code { color: var(--mut); font-variant-numeric: tabular-nums; }
+.ov-cc-pop li.ov-cc-none { display: block; color: var(--mut); cursor: default; }
+.ov-plan-field { grid-column: 1 / -1; }
+.ov-plan-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.ov-plan-hint { color: var(--mut); font-size: .85rem; }
+
 .ov-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .ov-success { text-align: center; box-shadow: 0 0 50px rgba(101,221,147,.2); }
 .ov-success svg { width: 80px; height: 80px; }

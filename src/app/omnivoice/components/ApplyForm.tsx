@@ -5,10 +5,12 @@ import Link from 'next/link';
 import { PLANS, PlanId } from '../data/content';
 import { BOOKING_URL, DECK_PATH, FORM_ENDPOINT, MIN_FILL_MS } from '../data/config';
 import {
-  Application, COUNTRY_CODES, DEPARTMENTS, EMPTY_APPLICATION, FIELD_ORDER, Field, LEVELS,
+  Application, DEPARTMENTS, EMPTY_APPLICATION, FIELD_ORDER, Field, LEVELS,
   normaliseApplication, validateApplication,
 } from '../data/application';
 import { track } from '../hooks/track';
+import CountrySelect from './CountrySelect';
+import { scrollToId } from './scrollToId';
 
 interface Result { demo?: boolean; replied?: boolean; deck?: boolean; booking?: boolean }
 
@@ -18,11 +20,12 @@ function successMessage(r: Result) {
   return "You're on the list. Our team will email you the next steps.";
 }
 
-export default function ApplyForm({ plan }: { plan: PlanId | null }) {
+export default function ApplyForm({ plan, onPlanChange }: { plan: PlanId | null; onPlanChange: (p: PlanId | null) => void }) {
   const [values, setValues] = useState<Application>(EMPTY_APPLICATION);
   const [touched, setTouched] = useState<Partial<Record<Field, boolean>>>({});
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [result, setResult] = useState<Result>({});
+  const [iso, setIso] = useState('IN');
   const [message, setMessage] = useState('');
   const shownAt = useRef(0);
   const trap = useRef<HTMLInputElement>(null);
@@ -31,6 +34,7 @@ export default function ApplyForm({ plan }: { plan: PlanId | null }) {
   const errors = validateApplication(values);
   const invalid = Object.keys(errors).length > 0;
   const planName = PLANS.find((p) => p.id === plan)?.name ?? 'Not selected';
+  const planInfo = PLANS.find((p) => p.id === plan);
 
   useEffect(() => { shownAt.current = Date.now(); }, []);
   useEffect(() => { if (status === 'done') success.current?.focus(); }, [status]);
@@ -99,8 +103,8 @@ export default function ApplyForm({ plan }: { plan: PlanId | null }) {
       <div className="ov-wrap ov-form-wrap">
         <div className="ov-head">
           <p className="ov-kicker ov-green">Limited beta slots</p>
-          <h2 id="ov-apply-title">Apply for the beta</h2>
-          <p className="ov-lead">Takes a minute. We reply by email.</p>
+          <h2 id="ov-apply-title">Join the Beta</h2>
+          <p className="ov-lead">Run OmniVoice on live calls for 15 days or 1,500 minutes, whichever comes first. Signing up takes a minute.</p>
         </div>
         {result.demo && <p className="ov-demo">Demo mode: not submitted</p>}
         {status === 'done' ? (
@@ -109,35 +113,33 @@ export default function ApplyForm({ plan }: { plan: PlanId | null }) {
             <p>{successMessage(result)}</p>
             <div className="ov-success-actions">
               <a className="ov-btn ov-btn-primary" href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => track('omnivoice_book_click', { place: 'form' })}>Book your discovery call</a>
-              <a className="ov-btn ov-btn-ghost" href={DECK_PATH} target="_blank" rel="noopener" onClick={() => track('omnivoice_deck_click', { place: 'form' })}>View the deck</a>
+              <a className="ov-btn ov-btn-ghost" href={DECK_PATH} target="_blank" rel="noopener" onClick={() => track('omnivoice_deck_click', { place: 'form' })}>Download the deck</a>
             </div>
           </div>
         ) : (
           <form ref={form} className="ov-card ov-form" noValidate onSubmit={submit}>
-            <label htmlFor="ov-fullName">Full name<input {...bind('fullName')} autoComplete="name" />{error('fullName')}</label>
+            <label htmlFor="ov-fullName">Full Name<input {...bind('fullName')} autoComplete="name" />{error('fullName')}</label>
             <div className="ov-field">
-              <label htmlFor="ov-mobile">Mobile number</label>
+              <label htmlFor="ov-mobile">Mobile Number</label>
               <div className="ov-phone">
-                <select name="countryCode" aria-label="Country code" value={values.countryCode}
-                  onChange={(e) => setValues((v) => ({ ...v, countryCode: e.target.value }))}>
-                  {COUNTRY_CODES.map((c) => <option key={c.code} value={c.code}>{c.label}</option>)}
-                </select>
-                <input {...bind('mobile')} type="tel" inputMode="numeric" autoComplete="tel-national" maxLength={12} placeholder="10 digits" />
+                <CountrySelect iso={iso} invalid={show('mobile')} describedBy={show('mobile') ? 'ov-mobile-error' : undefined}
+                  onChange={(c) => { setIso(c.iso); setValues((v) => ({ ...v, countryCode: c.dial })); }} />
+                <input {...bind('mobile')} type="tel" inputMode="numeric" autoComplete="tel-national" maxLength={16} placeholder={values.countryCode === '+91' ? '10 digits' : 'Mobile number'} />
               </div>
               {error('mobile')}
             </div>
-            <label htmlFor="ov-email">Business email<input {...bind('email')} type="email" inputMode="email" autoComplete="email" placeholder="you@yourcompany.com" />{error('email')}</label>
-            <label htmlFor="ov-company">Company name<input {...bind('company')} autoComplete="organization" />{error('company')}</label>
+            <label htmlFor="ov-email">Business Email<input {...bind('email')} type="email" inputMode="email" autoComplete="email" placeholder="you@yourcompany.com" />{error('email')}</label>
+            <label htmlFor="ov-company">Company Name<input {...bind('company')} autoComplete="organization" />{error('company')}</label>
             <label htmlFor="ov-department">Department
               <select {...bind('department')}>
-                <option value="">Choose one</option>
+                <option value="">Choose One</option>
                 {DEPARTMENTS.map((d) => <option key={d}>{d}</option>)}
               </select>
               {error('department')}
             </label>
             <label htmlFor="ov-level">Level
               <select {...bind('level')}>
-                <option value="">Choose one</option>
+                <option value="">Choose One</option>
                 {LEVELS.map((l) => <option key={l}>{l}</option>)}
               </select>
               {error('level')}
@@ -156,10 +158,20 @@ export default function ApplyForm({ plan }: { plan: PlanId | null }) {
               <p id="ov-consent-links">Read the <Link href="/terms-of-service" target="_blank">terms</Link> and <Link href="/privacy-policy" target="_blank">privacy policy</Link>.</p>
               {error('consent')}
             </div>
-            <p className="ov-plan-chosen">Beta plan: <b>{planName}</b></p>
+            <div className="ov-field ov-plan-field">
+              <label htmlFor="ov-plan">Beta Plan (Optional)</label>
+              <div className="ov-plan-row">
+                <select id="ov-plan" name="plan" value={plan ?? ''} onChange={(e) => { const id = (e.target.value || null) as PlanId | null; if (id) track('omnivoice_plan_select', { plan: id }); onPlanChange(id); }}>
+                  <option value="">Not Sure Yet</option>
+                  {PLANS.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+                </select>
+                <button type="button" className="ov-btn ov-btn-ghost ov-btn-small" onClick={() => { track('omnivoice_plan_know_more', { plan: plan ?? 'none' }); scrollToId('plans'); }}>Know More</button>
+              </div>
+              {planInfo && <span className="ov-plan-hint">{planInfo.connects}</span>}
+            </div>
             {status === 'error' && <p className="ov-error ov-form-error" role="alert">{message}</p>}
             <button type="submit" className="ov-btn ov-btn-primary" aria-disabled={invalid || status === 'sending'}>
-              {status === 'sending' ? 'Sending…' : status === 'error' ? 'Try again' : 'Apply for the Beta'}
+              {status === 'sending' ? 'Sending…' : status === 'error' ? 'Try again' : 'Sign up. Connect. Discuss. Build. Launch'}
             </button>
           </form>
         )}

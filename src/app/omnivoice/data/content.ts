@@ -1,12 +1,12 @@
 /** All page copy. Only approved facts: do not add statistics, names or certifications here. */
 export const PRICE_DISCLAIMER =
-  'Prices are for Indian businesses only (INR, excluding GST). Pricing for other regions will be different.';
+  'Prices are in INR, excluding GST. Implementations outside the territory of India shall be priced differently in compliance with the extant rules, regulations and laws of the host jurisdiction.';
 
 export const HERO = {
   badge: 'BETA NOW OPEN - LIMITED SLOTS',
   sub: 'Enterprise voice AI for inbound and outbound calls.',
   chips: ['15 days or 1,500 min of live usage', 'Free agent and call-flow build', 'White-glove setup'],
-  apply: 'Apply for the Beta',
+  apply: 'Join the Beta',
   ghost: 'See the problem',
 };
 
@@ -108,8 +108,8 @@ const COMMON = '15 days or 1,500 minutes of live usage, whichever comes first';
 const BUILD = 'Free AI agent and call-flow development';
 
 export const PLANS: Plan[] = [
-  { id: 'explore', name: 'Explore', fee: 'Rs 0', connects: 'Google Sheets or simple docs',
-    bullets: ['Connects to Google Sheets or simple documents', BUILD, COMMON] },
+  { id: 'explore', name: 'Explore', fee: 'Rs 0', connects: 'Spreadsheets or data files',
+    bullets: ['Connects to spreadsheets or data files', BUILD, COMMON] },
   { id: 'integrate', name: 'Integrate', fee: 'Rs 20,000', connects: 'API into your system',
     bullets: ['API integration with your system', BUILD, COMMON] },
   { id: 'customise', name: 'Customise', fee: 'Rs 40,000', connects: 'POC and custom flow',
@@ -137,7 +137,7 @@ export interface FitQuestion {
 
 export const FIT_QUESTIONS: FitQuestion[] = [
   { q: 'Where do your customer records live today?', options: [
-    { label: 'Sheets or documents', plan: 'explore' },
+    { label: 'Spreadsheets or data files', plan: 'explore' },
     { label: 'A CRM or system with an API', plan: 'integrate' },
     { label: 'A custom or unusual setup', plan: 'customise' },
   ] },
@@ -181,4 +181,4 @@ export const FAQS: Disclosure[] = [
   { title: 'Which languages are supported?', body: 'OmniVoice is multilingual, including Hindi, Marathi and Gujarati code-switching.' },
 ];
 
-export const FINAL = { title: 'Stop the clock. Start the beta.', apply: 'Apply for the Beta' };
+export const FINAL = { title: 'Stop the clock. Start the beta.', apply: 'Join the Beta' };
