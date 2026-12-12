@@ -14,5 +14,5 @@ export const MIN_FILL_MS = 3000;
 export const BOOKING_URL = 'https://calendly.com/contact-aplictsolutions/30min';
 
 /** The beta deck. To replace it, add the new file under a NEW name in public/omnivoice/deck, point DECK_FILE at it and delete the old one. */
-export const DECK_FILE = 'OmniVoice-AI-Deck-v2.pptx';
+export const DECK_FILE = 'OmniVoice-AI-Deck-v3.pdf';
 export const DECK_PATH = `/omnivoice/deck/${DECK_FILE}`;
