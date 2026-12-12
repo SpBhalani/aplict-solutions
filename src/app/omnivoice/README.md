@@ -10,7 +10,7 @@ emails the team, then emails the applicant a thank-you with the deck and booking
 Server env:
 - `RESEND_API_KEY`: unset = demo mode in development, error in production.
 - `RESEND_FROM_EMAIL`: must be on a domain verified in Resend, otherwise the applicant email is rejected.
-- Deck: the file is `public/omnivoice/deck/OmniVoice-AI-Deck-v3.pdf` (name set in `DECK_FILE` in `data/config.ts`). To update it, add the new file under a new name, point `DECK_FILE` at it and delete the old one, so Git, browsers and CDNs never serve a stale copy. The applicant email attaches it, and the site links it from the form's success state and the final section. If the file is missing, the email links `OMNIVOICE_DECK_URL` (https) instead, or promises to send it and the team mail says so.
+- Deck: the file is `public/omnivoice/deck/OmniVoice-AI-Deck-v4.pdf` (name set in `DECK_FILE` in `data/config.ts`). To update it, add the new file under a new name, point `DECK_FILE` at it and delete the old one, so Git, browsers and CDNs never serve a stale copy. The applicant email attaches it, and the site links it from the form's success state and the final section. If the file is missing, the email links `OMNIVOICE_DECK_URL` (https) instead, or promises to send it and the team mail says so.
 - Booking: `BOOKING_URL` in `data/config.ts` (the Calendly 30-minute page). `OMNIVOICE_BOOKING_URL` overrides it in the email.
 - `OMNIVOICE_NOTIFY_EMAIL`: optional, default contact@aplictsolutions.com.
 
